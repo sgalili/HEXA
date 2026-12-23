@@ -487,6 +487,8 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
 @media (min-width: 901px) { .lang-ltr .hero-text { width: 30%; } }
 
 @media (max-width: 900px) { .hero-text { padding-top: 64px; } }
+.arrive-note{display:inline-block;margin-top:14px!important;padding:8px 14px;background:rgba(255,255,255,.75);border:1.5px solid var(--ink);border-radius:12px;font-size:clamp(14px,1.15cqw,18px)!important;font-weight:700;line-height:1.4}
+.cart-arrive{display:block;margin:10px 0 12px!important;font-size:15px!important;background:#fff7d6}
 </style>
 </head>
 <body>
@@ -525,6 +527,7 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
         <h1>חולצה אחת.<br>קיץ שלם.</h1>
         <p>חולצות קיץ נוחות לבנים, עם לוגו קטן מקדימה וגדול מאחור.</p>
         <p class="hero-price">כל חולצה <strong id="hero-price">129 ש״ח</strong></p>
+        <p class="arrive-note" data-late="59">📦 זמן הגעה: בדרך כלל 3 עד 4 שבועות, לפעמים קצת יותר ולפעמים פחות.</p>
         <a class="button" href="#shirts">לראות את החולצות</a>
       </div>
     </section>
@@ -725,7 +728,7 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
     <h2 id="ship-title">משלוח או איסוף?</h2>
     <div class="ship-ways two" id="ship-pick" role="group" aria-label="משלוח או איסוף?">
       <button type="button" data-way="pickup" aria-pressed="false"><span>איסוף עצמי<small>מראשון לציון</small></span><strong>חינם</strong></button>
-      <button type="button" data-way="home" aria-pressed="false"><span>משלוח עד הבית<small>לפי המרחק</small></span><strong>15–40 ש״ח*</strong></button>
+      <button type="button" data-way="home" aria-pressed="false"><span>משלוח עד הבית<small>לפי המרחק</small></span><strong>15 עד 40 ש״ח*</strong></button>
     </div>
     <form id="ship-form" hidden="">
       <label for="city">באיזו עיר או יישוב?</label>
@@ -782,7 +785,7 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
         <h3>איך מקבלים?</h3>
         <div class="ship-ways two" id="cart-ways" role="group" aria-label="איך מקבלים?">
           <button type="button" data-way="pickup" aria-pressed="false"><span>איסוף עצמי<small>מראשון לציון</small></span><strong>חינם</strong></button>
-          <button type="button" data-way="home" aria-pressed="false"><span>משלוח עד הבית<small>לפי המרחק</small></span><strong>15–40 ש״ח*</strong></button>
+          <button type="button" data-way="home" aria-pressed="false"><span>משלוח עד הבית<small>לפי המרחק</small></span><strong>15 עד 40 ש״ח*</strong></button>
         </div>
         <div id="cart-city-wrap" hidden="">
           <label for="cart-city">לאיזו עיר או יישוב?</label>
@@ -803,6 +806,7 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
       </div>
       <p class="total ship-line"><span id="cart-ship-name"></span> <span id="cart-ship-price"></span></p>
       <p class="total">סך הכול <strong id="cart-total"></strong></p>
+      <p class="arrive-note cart-arrive" data-late="60">📦 זמן הגעה: בדרך כלל 3 עד 4 שבועות, לפעמים קצת יותר ולפעמים פחות.</p>
       <button type="button" class="button" id="to-pay">לתשלום</button>
     </section>
 
@@ -826,7 +830,7 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
   </dialog>
 
   <!-- השינויים שעושים במצב אדמין נשמרים כאן -->
-  <script type="application/json" id="admin-data">{"texts":{"26":"","27":"","33":"0504687404","34":""},"time":1798044838066,"build":50,"colors":{"sea":"#d8eedf"},"moves":{"t28":{"x":-0.02963841138114997,"y":0.02608182010526267},"t29":{"x":-0.01896858328393598,"y":0.023117960877296978},"t36":{"x":0.0023710729104919974,"y":-0.012448132780082987},"t37":{"x":0.004149377593360996,"y":-0.01363365114547829},"t32":{"x":-0.006520450503852994,"y":-0.03141671606401897},"t33":{"x":0.040900971526285565,"y":-0.026674461703930785,"size":1.771561000000001},"contact:2":{"x":-0.015411973918197985,"y":0.004149413773062389},"#call":{"x":-0.05631301780388635,"y":-0.07350318786584915}},"gone":["contact:3","contact:4","contact:2"],"goneNames":{"contact:3":"050-XXX-XXXX","contact:4":"מספר לדוגמה","contact:2":"להתקשר זה מספר לדוגמה, אז לא מתב"},"js":"// לחיצה על המספר מתקשרת\nconst line = document.querySelector(\"#contact > p\");\nconst digits = line.innerText.replace(/\\D/g, \"\");\nif (digits.length >= 9 && !line.querySelector(\"a\")) {\n  const link = document.createElement(\"a\");\n  link.href = \"tel:\" + digits;\n  link.textContent = line.textContent;\n  line.replaceChildren(link);\n}\n","public":true,"css":"/* קישוט למספר הטלפון */\n#contact > p { position: relative; display: inline-flex; align-items: center; gap: 18px; margin-top: 30px; padding: 12px 34px 12px 12px; direction: ltr; font-size: 22px; font-weight: 800; letter-spacing: .09em; color: #fff;\n  background: radial-gradient(circle at 18% 0%, #3a434a 0, transparent 55%), linear-gradient(135deg, #2a3137, #14181b); border-radius: 999px;\n  box-shadow: inset 0 0 0 2px rgba(255, 224, 138, .55), 0 6px 0 var(--sun), 0 18px 30px -12px rgba(29, 34, 38, .55); transition: transform .2s, box-shadow .2s; }\n#contact > p:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 2px var(--sun), 0 9px 0 var(--sun), 0 24px 34px -12px rgba(29, 34, 38, .6); }\n/* האייקון: משושה צהוב, כמו בלוגו */\n#contact > p::before { content: \"\"; flex: none; width: 50px; height: 56px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);\n  background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%231d2226%22%20d%3D%22M6.6%2010.8a15.1%2015.1%200%200%200%206.6%206.6l2.2-2.2a1%201%200%200%201%201-.25%2011.4%2011.4%200%200%200%203.6.57%201%201%200%200%201%201%201V20a1%201%200%200%201-1%201A17%2017%200%200%201%203%204a1%201%200%200%201%201-1h3.5a1%201%200%200%201%201%201c0%201.25.2%202.45.57%203.57a1%201%200%200%201-.25%201z%22/%3E%3C/svg%3E\") center / 24px no-repeat, linear-gradient(160deg, #fff1bd, var(--sun) 55%, #f1c34e); animation: ring 2.6s ease-in-out infinite; }\n/* משושים קטנים מקשטים בצד */\n#contact > p::after { content: \"\"; position: absolute; right: -58px; top: 50%; width: 52px; height: 36px; translate: 0 -50%; background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffe08a%22%20stroke-width%3D%222.4%22%3E%3Cpath%20d%3D%22M14%204l10%206v12l-10%206-10-6V10z%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M40%2014l8%204.6v9.2L40%2032.4l-8-4.6v-9.2z%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M53%203l5%202.9v5.8L53%2014.6l-5-2.9V5.9z%22%20opacity%3D%22.35%22/%3E%3C/g%3E%3C/svg%3E\") center / contain no-repeat; }\n#contact > p a { color: inherit; text-decoration: none; }\n#contact > p a:hover { color: var(--sun); }\n@keyframes ring { 0%, 70%, 100% { rotate: 0deg; } 75% { rotate: -12deg; } 80% { rotate: 10deg; } 85% { rotate: -8deg; } 90% { rotate: 5deg; } }\n@media (prefers-reduced-motion: reduce) { #contact > p::before { animation: none; } #contact > p { transition: none; } }\n@media (max-width: 600px) { #contact > p::after { display: none; } }\n","file":""}</script>
+  <script type="application/json" id="admin-data">{"texts":{"26":"","27":"","33":"0504687404","34":""},"time":1798068270712,"build":51,"colors":{"sea":"#d8eedf"},"moves":{"t28":{"x":-0.02963841138114997,"y":0.02608182010526267},"t29":{"x":-0.01896858328393598,"y":0.023117960877296978},"t36":{"x":0.0023710729104919974,"y":-0.012448132780082987},"t37":{"x":0.004149377593360996,"y":-0.01363365114547829},"t32":{"x":-0.006520450503852994,"y":-0.03141671606401897},"t33":{"x":0.040900971526285565,"y":-0.026674461703930785,"size":1.771561000000001},"contact:2":{"x":-0.015411973918197985,"y":0.004149413773062389},"#call":{"x":-0.05631301780388635,"y":-0.07350318786584915}},"gone":["contact:3","contact:4","contact:2"],"goneNames":{"contact:3":"050-XXX-XXXX","contact:4":"מספר לדוגמה","contact:2":"להתקשר זה מספר לדוגמה, אז לא מתב"},"js":"// לחיצה על המספר מתקשרת\nconst line = document.querySelector(\"#contact > p\");\nconst digits = line.innerText.replace(/\\D/g, \"\");\nif (digits.length >= 9 && !line.querySelector(\"a\")) {\n  const link = document.createElement(\"a\");\n  link.href = \"tel:\" + digits;\n  link.textContent = line.textContent;\n  line.replaceChildren(link);\n}\n","public":true,"css":"/* קישוט למספר הטלפון */\n#contact > p { position: relative; display: inline-flex; align-items: center; gap: 18px; margin-top: 30px; padding: 12px 34px 12px 12px; direction: ltr; font-size: 22px; font-weight: 800; letter-spacing: .09em; color: #fff;\n  background: radial-gradient(circle at 18% 0%, #3a434a 0, transparent 55%), linear-gradient(135deg, #2a3137, #14181b); border-radius: 999px;\n  box-shadow: inset 0 0 0 2px rgba(255, 224, 138, .55), 0 6px 0 var(--sun), 0 18px 30px -12px rgba(29, 34, 38, .55); transition: transform .2s, box-shadow .2s; }\n#contact > p:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 2px var(--sun), 0 9px 0 var(--sun), 0 24px 34px -12px rgba(29, 34, 38, .6); }\n/* האייקון: משושה צהוב, כמו בלוגו */\n#contact > p::before { content: \"\"; flex: none; width: 50px; height: 56px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);\n  background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%231d2226%22%20d%3D%22M6.6%2010.8a15.1%2015.1%200%200%200%206.6%206.6l2.2-2.2a1%201%200%200%201%201-.25%2011.4%2011.4%200%200%200%203.6.57%201%201%200%200%201%201%201V20a1%201%200%200%201-1%201A17%2017%200%200%201%203%204a1%201%200%200%201%201-1h3.5a1%201%200%200%201%201%201c0%201.25.2%202.45.57%203.57a1%201%200%200%201-.25%201z%22/%3E%3C/svg%3E\") center / 24px no-repeat, linear-gradient(160deg, #fff1bd, var(--sun) 55%, #f1c34e); animation: ring 2.6s ease-in-out infinite; }\n/* משושים קטנים מקשטים בצד */\n#contact > p::after { content: \"\"; position: absolute; right: -58px; top: 50%; width: 52px; height: 36px; translate: 0 -50%; background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffe08a%22%20stroke-width%3D%222.4%22%3E%3Cpath%20d%3D%22M14%204l10%206v12l-10%206-10-6V10z%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M40%2014l8%204.6v9.2L40%2032.4l-8-4.6v-9.2z%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M53%203l5%202.9v5.8L53%2014.6l-5-2.9V5.9z%22%20opacity%3D%22.35%22/%3E%3C/g%3E%3C/svg%3E\") center / contain no-repeat; }\n#contact > p a { color: inherit; text-decoration: none; }\n#contact > p a:hover { color: var(--sun); }\n@keyframes ring { 0%, 70%, 100% { rotate: 0deg; } 75% { rotate: -12deg; } 80% { rotate: 10deg; } 85% { rotate: -8deg; } 90% { rotate: 5deg; } }\n@media (prefers-reduced-motion: reduce) { #contact > p::before { animation: none; } #contact > p { transition: none; } }\n@media (max-width: 600px) { #contact > p::after { display: none; } }\n","file":""}</script>
   <script>const cleanPage = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;</script><script>// נוצר אוטומטית: כל היישובים, מחולקים לפי מחיר שליח לפי מרחק (בערך)
 // מחירון "שליחות בזמן", ינואר 2026, חבילה עד 1 ק"ג. אלה מחירי "החל מ-"
 const placesByPrice = {
@@ -858,7 +862,7 @@ const shirts = [
 
 // המידות שאפשר לבחור
 // ===== שינויים ממצב אדמין =====
-const buildNumber = 50;
+const buildNumber = 51;
 let admin = JSON.parse(document.getElementById("admin-data").textContent);
 const isPublic = Boolean(admin.public);
 try {
@@ -1936,6 +1940,7 @@ document.addEventListener("click", event => {
     ["אפשר לבחור כל צבע וכל מידה.", "Any color, any size.", "Любой цвет и любой размер.", "يمكنك اختيار أي لون وأي مقاس."],
     ["לבחור חולצות", "Choose T-shirts", "Выбрать футболки", "اختر القمصان"],
     ["מבצע חולצות", "T-shirt deal", "Акция на футболки", "عرض القمصان"],
+    ["📦 זמן הגעה: בדרך כלל # עד # שבועות, לפעמים קצת יותר ולפעמים פחות.", "📦 Delivery time: usually #–# weeks, sometimes a bit more and sometimes less.", "📦 Срок доставки: обычно #–# недели, иногда чуть больше, иногда меньше.", "📦 مدة الوصول: عادةً #–# أسابيع، أحيانًا أكثر قليلًا وأحيانًا أقل."],
     ["הנחת מבצע", "Deal discount", "Скидка по акции", "خصم العرض"],
     ["👕🧢 מבצע לכל החברים: # חולצות ו־# כובעים ב־# ש״ח", "👕🧢 Deal for all the friends: # T-shirts and # caps for # ₪", "👕🧢 Акция для всех друзей: # футболки и # кепки за # ₪", "👕🧢 عرض لكل الأصدقاء: # قمصان و# قبعات بـ # ₪"],
     // חולצות ומידות
@@ -2089,7 +2094,7 @@ document.addEventListener("click", event => {
     ["לרוב היישובים", "to most towns", "в большинство городов", "لمعظم البلدات"],
     ["חינם", "Free", "Бесплатно", "مجانًا"],
     ["חינם*", "Free*", "Бесплатно*", "مجانًا*"],
-    ["#–# ש״ח*", "#–# ₪*", "#–# ₪*", "#–# ₪*"],
+    ["# עד # ש״ח*", "#–# ₪*", "#–# ₪*", "#–# ₪*"],
     ["לפי המרחק", "By distance", "По расстоянию", "حسب المسافة"],
     ["* עד # דקות נסיעה מראשון לציון: # ש״ח. עד # דקות: # ש״ח. יותר רחוק: # ש״ח. אין משלוח לאילת, לערבה וליישובים שליד עזה. זו הדגמה: העיר והרחוב לא נשמרים ולא נשלחים לשום מקום.", "* Up to # minutes' drive from Rishon LeZion: # ₪. Up to # minutes: # ₪. Farther: # ₪. No delivery to Eilat, the Arava or communities near Gaza. This is a demo: the town and street are not saved or sent anywhere.", "* До # минут езды от Ришон-ле-Циона: # ₪. До # минут: # ₪. Дальше: # ₪. Нет доставки в Эйлат, Араву и населённые пункты у Газы. Это демо: город и улица нигде не сохраняются и никуда не отправляются.", "* حتى # دقيقة بالسيارة من ريشون لتسيون: # ₪. حتى # دقيقة: # ₪. أبعد: # ₪. لا يوجد توصيل إلى إيلات والعربة والبلدات القريبة من غزة. هذا عرض تجريبي: المدينة والشارع لا يُحفظان ولا يُرسلان إلى أي مكان."],
     ["באיזו עיר או יישוב?", "Which town?", "Какой город?", "أي مدينة أو بلدة؟"],
