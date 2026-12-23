@@ -489,6 +489,27 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
 @media (max-width: 900px) { .hero-text { padding-top: 64px; } }
 .arrive-note{display:inline-block;margin-top:14px!important;padding:8px 14px;background:rgba(255,255,255,.75);border:1.5px solid var(--ink);border-radius:12px;font-size:clamp(14px,1.15cqw,18px)!important;font-weight:700;line-height:1.4}
 .cart-arrive{display:block;margin:10px 0 12px!important;font-size:15px!important;background:#fff7d6}
+.thanks{text-align:center}
+.thanks-check{width:72px;height:72px;margin:4px auto 10px;border-radius:50%;background:#25d366;color:#fff;font-size:42px;font-weight:900;display:grid;place-items:center;animation:pop .5s ease-out}
+@keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.thanks-check{animation:none}}
+.thanks-sub{font-weight:700;margin:6px 0}
+.thanks-box{text-align:start;margin:14px 0;padding:14px 16px;border:1.5px solid var(--stone);border-radius:14px;background:var(--page)}
+.thanks-box h3{margin:0 0 8px;font-size:18px}
+.thanks-box ul,.thanks-box ol{margin:0;padding-inline-start:22px;line-height:1.7}
+.thanks-total{display:flex;justify-content:space-between;margin:10px 0 0;padding-top:8px;border-top:1px solid var(--stone)}
+.thanks-share-title{font-weight:700;margin:16px 0 8px}
+.thanks-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.thanks-help{font-size:15px;opacity:.8;margin:14px 0}
+.wa-menu{display:inline-block;position:relative}
+.wa-menu summary{list-style:none;cursor:pointer}
+.wa-menu summary::-webkit-details-marker{display:none}
+.wa-options{margin-top:10px;padding:14px;background:#e7fbe9;border:2px solid #25d366;border-radius:16px 16px 16px 4px;display:flex;flex-direction:column;gap:8px;min-width:220px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.wa-hello{margin:0 0 4px;font-weight:800;font-size:18px}
+.wa-option{background:#fff;color:var(--ink);border:2px solid #25d366;justify-content:center}
+.contact-buttons{align-items:flex-start}
+.thanks-actions .button{width:auto;flex:1 1 30%;min-width:120px;margin:0}
+.thanks-actions .whatsapp{flex-basis:100%}
 </style>
 </head>
 <body>
@@ -704,7 +725,14 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
       </div>
       <div class="contact-buttons">
         <a class="button call-now" href="tel:0504687404" data-late="55">📞 להתקשר עכשיו</a>
-        <a class="button whatsapp" href="https://wa.me/972504687404?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%A0%D7%95%D7%AA%20HEXA%20%F0%9F%91%95" target="_blank" rel="noopener" data-late="54">💬 לכתוב לנו בוואטסאפ</a>
+<details class="wa-menu"><summary class="button whatsapp" data-late="54">💬 לכתוב לנו בוואטסאפ</summary>
+          <div class="wa-options">
+            <p class="wa-hello">היי! 👋 מה תרצו?</p>
+            <a class="button wa-option" target="_blank" rel="noopener" href="https://wa.me/972504687404?text=%D7%94%D7%99%D7%99%21%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A7%D7%A0%D7%95%D7%AA%20HEXA%20%F0%9F%91%95">🛒 לקנות</a>
+            <a class="button wa-option" target="_blank" rel="noopener" href="https://wa.me/972504687404?text=%D7%94%D7%99%D7%99%21%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20HEXA%20%E2%9D%93">❓ לשאול שאלה</a>
+            <a class="button wa-option" target="_blank" rel="noopener" href="https://wa.me/972504687404?text=%D7%94%D7%99%D7%99%20HEXA%21%20%F0%9F%99%82">💬 משהו אחר</a>
+          </div>
+        </details>
       </div>
       <div class="social-buttons">
         <a class="button social tiktok" href="https://www.tiktok.com/@hexa286" target="_blank" rel="noopener" aria-label="HEXA בטיקטוק"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v10.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c.5 2.5 2.5 4.5 5 5"></path></svg><span data-late="56">טיקטוק</span></a>
@@ -822,15 +850,37 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
     </section>
 
     <!-- שלב 3: סיום -->
-    <section data-step="done" hidden="">
+    <section data-step="done" class="thanks" hidden="">
+      <div class="thanks-check" aria-hidden="true">✓</div>
       <h2 id="done-title">ההזמנה התקבלה! 🎉</h2>
+      <p class="thanks-sub">תודה שבחרתם ב־HEXA! אתם עכשיו חלק מהחבורה 🐝</p>
       <p id="done-text"></p>
-      <button type="button" class="button" id="finish">חזרה לאתר</button>
+      <div class="thanks-box">
+        <h3>מה הזמנתם</h3>
+        <ul id="done-items"></ul>
+        <p class="thanks-total"><span>סך הכול ששולם</span> <strong id="done-total"></strong></p>
+      </div>
+      <div class="thanks-box">
+        <h3>מה קורה עכשיו?</h3>
+        <ol class="thanks-steps">
+          <li><strong>קיבלנו את ההזמנה</strong> ✅</li>
+          <li><strong>מכינים ואורזים</strong> 📦 בשקית שחורה של HEXA</li>
+          <li id="done-way"><strong>בדרך אליכם</strong> 🚚 בדרך כלל תוך 3 עד 4 שבועות, לפעמים קצת יותר ולפעמים פחות</li>
+        </ol>
+      </div>
+      <p class="thanks-share-title">רוצים לשתף חברים? יש מבצע לכל החברים: 3 חולצות ו־3 כובעים ב־549 ש״ח 👕🧢</p>
+      <div class="thanks-actions">
+        <a class="button whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=%D7%A7%D7%A0%D7%99%D7%AA%D7%99%20%D7%97%D7%95%D7%9C%D7%A6%D7%94%20%D7%A9%D7%9C%20HEXA%21%20%F0%9F%91%95%20%D7%99%D7%A9%20%D7%9C%D7%94%D7%9D%20%D7%9E%D7%91%D7%A6%D7%A2%20%D7%9C%D7%9B%D7%9C%20%D7%94%D7%97%D7%91%D7%A8%D7%99%D7%9D%3A%203%20%D7%97%D7%95%D7%9C%D7%A6%D7%95%D7%AA%20%D7%95%D6%BE3%20%D7%9B%D7%95%D7%91%D7%A2%D7%99%D7%9D%20%D7%91%D6%BE549%20%D7%A9%D7%B4%D7%97.%20https%3A//sgalili.github.io/HEXA/">💬 לשתף בוואטסאפ</a>
+        <a class="button social tiktok" href="https://www.tiktok.com/@hexa286" target="_blank" rel="noopener">טיקטוק</a>
+        <a class="button social instagram" href="https://www.instagram.com/hexa.129/" target="_blank" rel="noopener">אינסטגרם</a>
+      </div>
+      <p class="thanks-help">שאלה על ההזמנה? כתבו לנו בוואטסאפ ותציינו את מספר ההזמנה.</p>
+      <button type="button" class="button plain" id="finish">חזרה לאתר</button>
     </section>
   </dialog>
 
   <!-- השינויים שעושים במצב אדמין נשמרים כאן -->
-  <script type="application/json" id="admin-data">{"texts":{"26":"","27":"","33":"0504687404","34":""},"time":1798068270712,"build":51,"colors":{"sea":"#d8eedf"},"moves":{"t28":{"x":-0.02963841138114997,"y":0.02608182010526267},"t29":{"x":-0.01896858328393598,"y":0.023117960877296978},"t36":{"x":0.0023710729104919974,"y":-0.012448132780082987},"t37":{"x":0.004149377593360996,"y":-0.01363365114547829},"t32":{"x":-0.006520450503852994,"y":-0.03141671606401897},"t33":{"x":0.040900971526285565,"y":-0.026674461703930785,"size":1.771561000000001},"contact:2":{"x":-0.015411973918197985,"y":0.004149413773062389},"#call":{"x":-0.05631301780388635,"y":-0.07350318786584915}},"gone":["contact:3","contact:4","contact:2"],"goneNames":{"contact:3":"050-XXX-XXXX","contact:4":"מספר לדוגמה","contact:2":"להתקשר זה מספר לדוגמה, אז לא מתב"},"js":"// לחיצה על המספר מתקשרת\nconst line = document.querySelector(\"#contact > p\");\nconst digits = line.innerText.replace(/\\D/g, \"\");\nif (digits.length >= 9 && !line.querySelector(\"a\")) {\n  const link = document.createElement(\"a\");\n  link.href = \"tel:\" + digits;\n  link.textContent = line.textContent;\n  line.replaceChildren(link);\n}\n","public":true,"css":"/* קישוט למספר הטלפון */\n#contact > p { position: relative; display: inline-flex; align-items: center; gap: 18px; margin-top: 30px; padding: 12px 34px 12px 12px; direction: ltr; font-size: 22px; font-weight: 800; letter-spacing: .09em; color: #fff;\n  background: radial-gradient(circle at 18% 0%, #3a434a 0, transparent 55%), linear-gradient(135deg, #2a3137, #14181b); border-radius: 999px;\n  box-shadow: inset 0 0 0 2px rgba(255, 224, 138, .55), 0 6px 0 var(--sun), 0 18px 30px -12px rgba(29, 34, 38, .55); transition: transform .2s, box-shadow .2s; }\n#contact > p:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 2px var(--sun), 0 9px 0 var(--sun), 0 24px 34px -12px rgba(29, 34, 38, .6); }\n/* האייקון: משושה צהוב, כמו בלוגו */\n#contact > p::before { content: \"\"; flex: none; width: 50px; height: 56px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);\n  background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%231d2226%22%20d%3D%22M6.6%2010.8a15.1%2015.1%200%200%200%206.6%206.6l2.2-2.2a1%201%200%200%201%201-.25%2011.4%2011.4%200%200%200%203.6.57%201%201%200%200%201%201%201V20a1%201%200%200%201-1%201A17%2017%200%200%201%203%204a1%201%200%200%201%201-1h3.5a1%201%200%200%201%201%201c0%201.25.2%202.45.57%203.57a1%201%200%200%201-.25%201z%22/%3E%3C/svg%3E\") center / 24px no-repeat, linear-gradient(160deg, #fff1bd, var(--sun) 55%, #f1c34e); animation: ring 2.6s ease-in-out infinite; }\n/* משושים קטנים מקשטים בצד */\n#contact > p::after { content: \"\"; position: absolute; right: -58px; top: 50%; width: 52px; height: 36px; translate: 0 -50%; background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffe08a%22%20stroke-width%3D%222.4%22%3E%3Cpath%20d%3D%22M14%204l10%206v12l-10%206-10-6V10z%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M40%2014l8%204.6v9.2L40%2032.4l-8-4.6v-9.2z%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M53%203l5%202.9v5.8L53%2014.6l-5-2.9V5.9z%22%20opacity%3D%22.35%22/%3E%3C/g%3E%3C/svg%3E\") center / contain no-repeat; }\n#contact > p a { color: inherit; text-decoration: none; }\n#contact > p a:hover { color: var(--sun); }\n@keyframes ring { 0%, 70%, 100% { rotate: 0deg; } 75% { rotate: -12deg; } 80% { rotate: 10deg; } 85% { rotate: -8deg; } 90% { rotate: 5deg; } }\n@media (prefers-reduced-motion: reduce) { #contact > p::before { animation: none; } #contact > p { transition: none; } }\n@media (max-width: 600px) { #contact > p::after { display: none; } }\n","file":""}</script>
+  <script type="application/json" id="admin-data">{"texts":{"26":"","27":"","33":"0504687404","34":""},"time":1798068460016,"build":52,"colors":{"sea":"#d8eedf"},"moves":{"t28":{"x":-0.02963841138114997,"y":0.02608182010526267},"t29":{"x":-0.01896858328393598,"y":0.023117960877296978},"t36":{"x":0.0023710729104919974,"y":-0.012448132780082987},"t37":{"x":0.004149377593360996,"y":-0.01363365114547829},"t32":{"x":-0.006520450503852994,"y":-0.03141671606401897},"t33":{"x":0.040900971526285565,"y":-0.026674461703930785,"size":1.771561000000001},"contact:2":{"x":-0.015411973918197985,"y":0.004149413773062389},"#call":{"x":-0.05631301780388635,"y":-0.07350318786584915}},"gone":["contact:3","contact:4","contact:2"],"goneNames":{"contact:3":"050-XXX-XXXX","contact:4":"מספר לדוגמה","contact:2":"להתקשר זה מספר לדוגמה, אז לא מתב"},"js":"// לחיצה על המספר מתקשרת\nconst line = document.querySelector(\"#contact > p\");\nconst digits = line.innerText.replace(/\\D/g, \"\");\nif (digits.length >= 9 && !line.querySelector(\"a\")) {\n  const link = document.createElement(\"a\");\n  link.href = \"tel:\" + digits;\n  link.textContent = line.textContent;\n  line.replaceChildren(link);\n}\n","public":true,"css":"/* קישוט למספר הטלפון */\n#contact > p { position: relative; display: inline-flex; align-items: center; gap: 18px; margin-top: 30px; padding: 12px 34px 12px 12px; direction: ltr; font-size: 22px; font-weight: 800; letter-spacing: .09em; color: #fff;\n  background: radial-gradient(circle at 18% 0%, #3a434a 0, transparent 55%), linear-gradient(135deg, #2a3137, #14181b); border-radius: 999px;\n  box-shadow: inset 0 0 0 2px rgba(255, 224, 138, .55), 0 6px 0 var(--sun), 0 18px 30px -12px rgba(29, 34, 38, .55); transition: transform .2s, box-shadow .2s; }\n#contact > p:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 2px var(--sun), 0 9px 0 var(--sun), 0 24px 34px -12px rgba(29, 34, 38, .6); }\n/* האייקון: משושה צהוב, כמו בלוגו */\n#contact > p::before { content: \"\"; flex: none; width: 50px; height: 56px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);\n  background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%231d2226%22%20d%3D%22M6.6%2010.8a15.1%2015.1%200%200%200%206.6%206.6l2.2-2.2a1%201%200%200%201%201-.25%2011.4%2011.4%200%200%200%203.6.57%201%201%200%200%201%201%201V20a1%201%200%200%201-1%201A17%2017%200%200%201%203%204a1%201%200%200%201%201-1h3.5a1%201%200%200%201%201%201c0%201.25.2%202.45.57%203.57a1%201%200%200%201-.25%201z%22/%3E%3C/svg%3E\") center / 24px no-repeat, linear-gradient(160deg, #fff1bd, var(--sun) 55%, #f1c34e); animation: ring 2.6s ease-in-out infinite; }\n/* משושים קטנים מקשטים בצד */\n#contact > p::after { content: \"\"; position: absolute; right: -58px; top: 50%; width: 52px; height: 36px; translate: 0 -50%; background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffe08a%22%20stroke-width%3D%222.4%22%3E%3Cpath%20d%3D%22M14%204l10%206v12l-10%206-10-6V10z%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M40%2014l8%204.6v9.2L40%2032.4l-8-4.6v-9.2z%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M53%203l5%202.9v5.8L53%2014.6l-5-2.9V5.9z%22%20opacity%3D%22.35%22/%3E%3C/g%3E%3C/svg%3E\") center / contain no-repeat; }\n#contact > p a { color: inherit; text-decoration: none; }\n#contact > p a:hover { color: var(--sun); }\n@keyframes ring { 0%, 70%, 100% { rotate: 0deg; } 75% { rotate: -12deg; } 80% { rotate: 10deg; } 85% { rotate: -8deg; } 90% { rotate: 5deg; } }\n@media (prefers-reduced-motion: reduce) { #contact > p::before { animation: none; } #contact > p { transition: none; } }\n@media (max-width: 600px) { #contact > p::after { display: none; } }\n","file":""}</script>
   <script>const cleanPage = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;</script><script>// נוצר אוטומטית: כל היישובים, מחולקים לפי מחיר שליח לפי מרחק (בערך)
 // מחירון "שליחות בזמן", ינואר 2026, חבילה עד 1 ק"ג. אלה מחירי "החל מ-"
 const placesByPrice = {
@@ -862,7 +912,7 @@ const shirts = [
 
 // המידות שאפשר לבחור
 // ===== שינויים ממצב אדמין =====
-const buildNumber = 51;
+const buildNumber = 52;
 let admin = JSON.parse(document.getElementById("admin-data").textContent);
 const isPublic = Boolean(admin.public);
 try {
@@ -1228,12 +1278,23 @@ async function startPayPal() {
     }),
     onApprove: (data, actions) => actions.order.capture().then(order => {
       const id = order.id || data.orderID;
+      // רשימת מה שנקנה, לעמוד התודה
+      const doneItems = document.getElementById("done-items");
+      doneItems.innerHTML = "";
+      cart.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item.count + " × " + item.shirt.name + (item.shirt.hat ? "" : " (מידה " + item.size + ")");
+        doneItems.append(li);
+      });
+      document.getElementById("done-total").textContent = document.getElementById("cart-total").textContent;
+      const doneWay = document.getElementById("done-way");
+      if (delivery && delivery.way === "pickup") doneWay.innerHTML = "<strong>איסוף עצמי</strong> 🏠 מראשון לציון. כשהחבילה מוכנה, ניצור קשר לתאם (בדרך כלל תוך 3 עד 4 שבועות)";
       cart = [];
       drawCart();
       document.querySelectorAll(".card .message").forEach(message => { message.textContent = ""; });
       document.getElementById("done-title").textContent = test ? "תשלום הבדיקה עבר! 🎉" : "התשלום עבר! 🎉";
       document.getElementById("done-text").textContent = (test ? "זה היה במצב בדיקה, אז לא ירד כסף אמיתי. " : "תודה! ") +
-        "מספר ההזמנה: " + id + (delivery && delivery.way === "pickup" ? ". ניצור קשר כדי לתאם איסוף מראשון לציון." : ". החבילה תצא אליכם בקרוב.");
+        "מספר ההזמנה: " + id + (delivery && delivery.way === "pickup" ? ". ניצור קשר כדי לתאם איסוף מראשון לציון." : ". החבילה תצא אל " + delivery.city + ".");
       showStep("done");
     }),
     onCancel: () => { status.textContent = "התשלום בוטל. אפשר לנסות שוב."; },
@@ -1941,6 +2002,24 @@ document.addEventListener("click", event => {
     ["לבחור חולצות", "Choose T-shirts", "Выбрать футболки", "اختر القمصان"],
     ["מבצע חולצות", "T-shirt deal", "Акция на футболки", "عرض القمصان"],
     ["📦 זמן הגעה: בדרך כלל # עד # שבועות, לפעמים קצת יותר ולפעמים פחות.", "📦 Delivery time: usually #–# weeks, sometimes a bit more and sometimes less.", "📦 Срок доставки: обычно #–# недели, иногда чуть больше, иногда меньше.", "📦 مدة الوصول: عادةً #–# أسابيع، أحيانًا أكثر قليلًا وأحيانًا أقل."],
+    ["היי! 👋 מה תרצו?", "Hi! 👋 What would you like?", "Привет! 👋 Чем помочь?", "مرحبًا! 👋 ماذا تريدون؟"],
+    ["🛒 לקנות", "🛒 Buy", "🛒 Купить", "🛒 شراء"],
+    ["❓ לשאול שאלה", "❓ Ask a question", "❓ Задать вопрос", "❓ طرح سؤال"],
+    ["💬 משהו אחר", "💬 Something else", "💬 Другое", "💬 شيء آخر"],
+    ["תודה שבחרתם ב־HEXA! אתם עכשיו חלק מהחבורה 🐝", "Thanks for choosing HEXA! You're part of the crew now 🐝", "Спасибо, что выбрали HEXA! Теперь вы в нашей команде 🐝", "شكرًا لاختياركم HEXA! أنتم الآن جزء من الفريق 🐝"],
+    ["מה הזמנתם", "Your order", "Ваш заказ", "طلبكم"],
+    ["סך הכול ששולם", "Total paid", "Всего оплачено", "المجموع المدفوع"],
+    ["מה קורה עכשיו?", "What happens now?", "Что дальше?", "ماذا يحدث الآن؟"],
+    ["קיבלנו את ההזמנה", "We got your order", "Мы получили заказ", "استلمنا طلبكم"],
+    ["מכינים ואורזים", "Packing it", "Собираем и упаковываем", "نحضّر ونغلّف"],
+    ["📦 בשקית שחורה של HEXA", "📦 in a black HEXA bag", "📦 в чёрный пакет HEXA", "📦 في كيس HEXA أسود"],
+    ["בדרך אליכם", "On its way", "Уже в пути", "في الطريق إليكم"],
+    ["🚚 בדרך כלל תוך # עד # שבועות, לפעמים קצת יותר ולפעמים פחות", "🚚 usually within # to # weeks, sometimes a bit more and sometimes less", "🚚 обычно за # – # недели, иногда чуть дольше, иногда быстрее", "🚚 عادةً خلال # إلى # أسابيع، أحيانًا أكثر قليلًا وأحيانًا أقل"],
+    ["רוצים לשתף חברים? יש מבצע לכל החברים: # חולצות ו־# כובעים ב־# ש״ח 👕🧢", "Want to tell your friends? There's a deal for all the friends: # T-shirts and # caps for # ₪ 👕🧢", "Хотите поделиться с друзьями? Есть акция для всех друзей: # футболки и # кепки за # ₪ 👕🧢", "تريدون مشاركة الأصدقاء؟ يوجد عرض لكل الأصدقاء: # قمصان و# قبعات بـ # ₪ 👕🧢"],
+    ["💬 לשתף בוואטסאפ", "💬 Share on WhatsApp", "💬 Поделиться в WhatsApp", "💬 مشاركة عبر واتساب"],
+    ["שאלה על ההזמנה? כתבו לנו בוואטסאפ ותציינו את מספר ההזמנה.", "Question about your order? Message us on WhatsApp with your order number.", "Вопрос по заказу? Напишите нам в WhatsApp и укажите номер заказа.", "سؤال عن الطلب؟ راسلونا على واتساب واذكروا رقم الطلب."],
+    ["חזרה לאתר", "Back to the site", "Вернуться на сайт", "العودة إلى الموقع"],
+    ["איסוף עצמי", "Pickup", "Самовывоз", "استلام ذاتي"],
     ["הנחת מבצע", "Deal discount", "Скидка по акции", "خصم العرض"],
     ["👕🧢 מבצע לכל החברים: # חולצות ו־# כובעים ב־# ש״ח", "👕🧢 Deal for all the friends: # T-shirts and # caps for # ₪", "👕🧢 Акция для всех друзей: # футболки и # кепки за # ₪", "👕🧢 عرض لكل الأصدقاء: # قمصان و# قبعات بـ # ₪"],
     // חולצות ומידות
