@@ -3,7 +3,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HEXA | חולצות קיץ לבנים</title>
-  <meta name="description" content="HEXA: חולצות קיץ לבנים עם לוגו משושה. לבן, אפור ושחור. 2 חולצות ב־229 ש״ח, 3 ב־309 ש״ח.">
+  <meta name="description" content="HEXA: חולצות קיץ לבנים עם לוגו משושה וכובעים רקומים. 2 חולצות ב־229 ש״ח, 3 ב־309 ש״ח, ו־3 חולצות + 3 כובעים ב־549 ש״ח.">
+  <meta name="theme-color" content="#1d2226">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"HEXA","url":"https://sgalili.github.io/HEXA/","image":"https://sgalili.github.io/HEXA/og.jpg","priceRange":"₪89–₪129","address":{"@type":"PostalAddress","addressLocality":"ראשון לציון","addressCountry":"IL"},"sameAs":["https://www.tiktok.com/@hexa286","https://www.instagram.com/hexa.129/"],"makesOffer":[{"@type":"Offer","price":"129","priceCurrency":"ILS","itemOffered":{"@type":"Product","name":"חולצת HEXA"}},{"@type":"Offer","price":"89","priceCurrency":"ILS","itemOffered":{"@type":"Product","name":"כובע HEXA"}}]}</script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <meta property="og:site_name" content="HEXA">
@@ -519,9 +521,181 @@ footer { padding: 26px 20px 92px; text-align: center; font-size: 16px; color: va
 .addr-row input{width:100%;padding:10px 12px;border:1.5px solid var(--stone);border-radius:10px;font:inherit;background:#fff}
 .req-note{font-size:13px;margin:6px 0 0;opacity:.8}
 input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.18)}
+
+/* ===================== גרסה 2: תוספות ===================== */
+.skip-link{position:absolute;top:-60px;right:12px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+.skip-link:focus{top:10px}
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--sun),#f1b52c);transform-origin:right;transform:scaleX(0);z-index:60;pointer-events:none}
+.announce{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding:8px 16px;background:var(--ink);color:#fff;font-size:14px;font-weight:700;text-align:center}
+.announce span:empty{display:none}
+.v2-badge{position:fixed;bottom:16px;right:16px;z-index:55;background:#7b3fe4;color:#fff;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;pointer-events:none;opacity:.9}
+.fav-button{min-height:44px;padding:8px 14px;border:1.5px solid var(--stone);border-radius:14px;background:#fff;font:inherit;font-weight:700;cursor:pointer}
+.top{gap:6px 18px}
+.made-note{font-weight:700}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero-ctas .button{margin-top:0!important}
+.button.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.button.ghost:hover{background:rgba(29,34,38,.07)}
+.button.small{min-height:38px;padding:7px 14px;font-size:14px}
+button.link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+
+/* אמון */
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;max-width:1320px;margin:0 auto;padding:28px clamp(20px,5vw,72px)}
+.trust-item{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;padding:14px 16px;background:var(--sand);border-radius:16px}
+.trust-item span{grid-row:span 2;font-size:28px}
+.trust-item h3{font-size:16px;margin:0}
+.trust-item p{margin:0;font-size:14px;color:var(--soft-ink)}
+
+/* השוואת מבצעים */
+.compare{max-width:1320px;margin:0 auto;padding:40px clamp(20px,5vw,72px) 10px}
+.compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:18px}
+.compare-card{position:relative;padding:20px 16px;border:2px solid var(--stone);border-radius:18px;text-align:center;background:#fff}
+.compare-card h3{font-size:17px;margin:0}
+.compare-price{font-size:28px;font-weight:900;margin:8px 0 2px}
+.compare-save{color:#0f7a3a;font-weight:800;margin:0}
+.compare-card.hot{border-color:var(--sun)}
+.compare-card.best{border-color:var(--ink);background:var(--sun)}
+.compare-tag{position:absolute;top:-12px;right:50%;transform:translateX(50%);background:var(--ink);color:#fff;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.compare-code{margin-top:16px;font-weight:700;text-align:center}
+
+/* כרטיסים: לב ושיתוף */
+.card{position:relative}
+.fav-heart{position:absolute;top:10px;left:10px;z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12);transition:transform .15s}
+.fav-heart:hover{transform:scale(1.1)}
+.fav-heart[aria-pressed="true"]{animation:heart-pop .3s}
+@keyframes heart-pop{50%{transform:scale(1.3)}}
+.share-link{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;text-decoration:none;color:#128c4a}
+.share-link:hover{text-decoration:underline}
+.hat-card .stage img{transition:transform .35s ease}
+.hat-card:hover .stage img{transform:scale(1.03)}
+
+/* מידת כובע */
+.cap-size{margin-top:28px;padding:14px 18px;background:var(--sand);border-radius:16px}
+.cap-size summary{font-weight:800;cursor:pointer}
+.cap-size p{margin:10px 0 0}
+
+/* להרכיב לוק */
+.combo{max-width:1100px;margin:0 auto;padding:30px clamp(20px,5vw,72px) 80px}
+.combo-box{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin-top:20px;padding:20px;border:2px solid var(--stone);border-radius:22px;background:#fff}
+.combo-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.combo-pics img{width:100%;height:auto;border-radius:14px;background:var(--stone)}
+.combo-form{display:flex;flex-direction:column;gap:12px}
+.combo-form label{display:flex;flex-direction:column;gap:4px;font-weight:700}
+.combo-form select{min-height:46px;padding:8px 12px;border:1.5px solid var(--stone);border-radius:12px;font:inherit;background:#fff}
+.combo-total{font-size:18px;margin:4px 0}
+@media (max-width:700px){.combo-box{grid-template-columns:1fr}}
+
+/* איך זה עובד */
+.how{max-width:1320px;margin:0 auto;padding:40px clamp(20px,5vw,72px) 60px;text-align:center}
+.how-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin:22px 0 0;padding:0;list-style:none;counter-reset:step}
+.how-steps li{position:relative;padding:24px 16px 18px;background:var(--sea);border-radius:18px;counter-increment:step}
+.how-steps li::before{content:counter(step);position:absolute;top:-12px;right:50%;transform:translateX(50%);width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:grid;place-items:center;font-size:14px}
+.how-steps span{font-size:34px}
+.how-steps h3{margin:6px 0 4px;font-size:18px}
+.how-steps p{margin:0;font-size:15px;color:var(--soft-ink)}
+
+/* ביקורות ותיוג */
+.reviews,.ugc{max-width:900px;margin:0 auto;padding:30px clamp(20px,5vw,72px) 40px;text-align:center}
+.reviews-empty{margin-top:16px;padding:26px 20px;border:2px dashed var(--stone);border-radius:20px}
+.reviews-stars{font-size:30px;letter-spacing:4px;color:#e0b43a;margin:0}
+.reviews-empty .button{margin-top:12px}
+.ugc{background:var(--sand);border-radius:24px;max-width:1000px;margin-bottom:40px}
+.ugc-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.ugc-tags span{padding:6px 12px;background:#fff;border-radius:999px;font-weight:700}
+
+.reply-time{font-weight:700;color:var(--soft-ink)}
+#questions .link{margin:-4px 0 10px;font-size:15px;font-weight:700}
+
+/* פוטר */
+footer{padding:36px clamp(20px,5vw,72px) 92px;background:var(--ink);color:#fff;text-align:start}
+.foot-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:22px;max-width:1100px;margin:0 auto}
+.foot-cols div{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.foot-cols strong{font-size:17px}
+.foot-cols a,.foot-cols .link{color:#e4e8ea;text-decoration:none;font-size:15px}
+.foot-cols a:hover,.foot-cols .link:hover{text-decoration:underline}
+.foot-line{max-width:1100px;margin:24px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;color:#c7ced2;text-align:center}
+
+/* חזרה למעלה והודעה */
+.to-top{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:50;width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.toast{position:fixed;bottom:76px;left:50%;transform:translate(-50%,20px);z-index:70;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-weight:700;opacity:0;transition:opacity .25s,transform .25s;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast-link{margin-inline-start:10px;background:var(--sun);color:var(--ink);border:0;border-radius:10px;padding:5px 12px;font:inherit;font-weight:800;cursor:pointer}
+
+/* חלונות מועדפים ומידע */
+#favs,#legal{width:min(560px,94vw);max-height:88vh;padding:26px 24px;border:0;border-radius:22px;overflow:auto}
+#favs::backdrop,#legal::backdrop{background:rgba(29,34,38,.5)}
+#favs .close,#legal .close{float:left}
+.fav-row{display:grid;grid-template-columns:70px 1fr auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--stone)}
+.fav-row img{width:70px;height:auto;border-radius:10px}
+.fav-remove{border:0;background:none;font-size:18px;cursor:pointer;padding:6px}
+.favs-empty{color:var(--soft-ink);margin-top:12px}
+#legal ul{padding-inline-start:20px;line-height:1.7}
+#legal li{margin-bottom:6px}
+.legal-note{font-size:14px;color:var(--soft-ink)}
+
+/* סל: הצעות, קוד, מתנה, צפי */
+.upsell{margin:10px 0;padding:10px 14px;background:#fff7d6;border:1.5px solid var(--sun);border-radius:12px;font-weight:700}
+.cross{margin:10px 0;padding:12px;background:var(--sea);border-radius:14px}
+.cross-title{margin:0 0 8px;font-weight:800}
+.cross-caps{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.cross-cap{flex:none;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:1.5px solid #fff;border-radius:12px;background:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.cross-cap:hover{border-color:var(--ink)}
+.cross-cap img{width:56px;height:auto;border-radius:8px}
+.promo{margin:10px 0;padding:10px 14px;border:1.5px solid var(--stone);border-radius:12px}
+.promo summary{font-weight:700;cursor:pointer}
+.promo-row{display:flex;gap:8px;margin-top:10px}
+.promo-row input{flex:1;min-width:0;padding:10px 12px;border:1.5px solid var(--stone);border-radius:10px;font:inherit;text-transform:uppercase}
+.promo-row button{padding:10px 16px;border:0;border-radius:10px;background:var(--ink);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.promo-msg{margin:8px 0 0;font-weight:700}
+.promo-msg.ok{color:#0f7a3a}.promo-msg.no{color:#c0392b}
+.gift-box{margin:10px 0}
+.gift{display:flex;align-items:center;gap:8px;font-weight:700;cursor:pointer}
+.gift input{width:20px;height:20px}
+#gift-note{width:100%;margin-top:8px;padding:10px 12px;border:1.5px solid var(--stone);border-radius:10px;font:inherit}
+.eta{margin:6px 0 10px;font-weight:700;color:#17747a}
+.cart-empty{text-align:center;padding:14px 0}
+.cart-empty p{margin:4px 0}
+.cart-empty .button{margin-top:10px}
+.thanks-tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.thanks-tools .button{width:auto}
+
+/* אנימציה בכניסה למסך */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.fav-heart,.hat-card .stage img{transition:none}.toast{transition:none}}
+
+/* הדפסה של עמוד התודה */
+@media print{
+  body.printing-order > *:not(#shop){display:none!important}
+  body.printing-order #shop{position:static;box-shadow:none;max-height:none}
+  body.printing-order .thanks-actions,body.printing-order .thanks-tools,body.printing-order #finish,body.printing-order .close{display:none!important}
+}
+.v2-tag{background:#7b3fe4;border-radius:999px;padding:1px 10px}
+.menu-toggle{display:none;min-height:44px;padding:8px 14px;border:1.5px solid var(--stone);border-radius:14px;background:#fff;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:760px){
+  .menu-toggle{display:inline-block}
+  .top nav{display:none;order:10;flex-basis:100%;flex-direction:column;gap:0;padding:6px 0 10px}
+  .top nav.open{display:flex}
+  .top nav a{padding:12px 4px;border-bottom:1px solid var(--stone);font-size:18px}
+}
+.hero-text p{margin-top:12px}
+.made-note{margin-top:8px!important;font-size:clamp(14px,1.1cqw,18px)!important}
+.hero-ctas{margin-top:16px}
+.hero-ctas .button{padding:10px 18px;white-space:nowrap}
+@media (min-width:901px) and (max-width:1350px){
+  .hero-text{width:34%}
+  .hero-text h1{font-size:clamp(34px,3.4cqw,60px)}
+  .hero-text p{font-size:15px}
+  .arrive-note{padding:6px 10px;font-size:13px!important}
+  .made-note{display:none}
+  .hero-ctas .button{min-height:40px;padding:8px 14px;font-size:15px}
+}
+.trust{grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr))}
 </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">דלגו לתוכן</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <!-- ===== תפריט עליון ===== -->
   <header class="top">
@@ -529,15 +703,19 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
       <span class="brand-logo" data-logo=""></span>
       <span class="brand-name">HEXA</span>
     </a>
-    <nav aria-label="תפריט ראשי">
+    <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">☰ תפריט</button>
+    <nav aria-label="תפריט ראשי" id="main-nav">
       <a href="#shirts">החולצות</a>
       <a href="#hats" data-late="">כובעים</a>
       <a href="#deals" data-late="18">מבצעים</a>
       <a href="#looks" data-late="17">איך ללבוש</a>
+      <a href="#how" data-late="61">איך זה עובד</a>
       <a href="#questions">שאלות</a>
+      <a href="#reviews" data-late="62">ביקורות</a>
       <a href="#about">על המותג</a>
       <a href="#contact">יצירת קשר</a>
     </nav>
+    <button type="button" class="fav-button" id="open-favs" aria-label="המועדפים שלי">❤️ <span id="fav-count">0</span></button>
     <button type="button" class="cart-button" id="open-cart">הסל שלי <span id="cart-count">0</span></button>
   </header>
 
@@ -548,7 +726,11 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
     <button type="button" class="rail-toggle" id="rail-toggle" aria-expanded="true">הסתר</button>
   </aside>
 
-  <main>
+  <main id="main" tabindex="-1">
+  <div class="announce" role="note">
+    <span>🏠 איסוף עצמי חינם</span><span>📦 משלוח מ־15 ש״ח</span><span>👕🧢 3+3 ב־549 ש״ח</span><span id="launch-count"></span>
+  </div>
+
 
     <!-- ===== פתיחה ===== -->
     <section class="hero" id="home">
@@ -558,8 +740,20 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
         <p>חולצות קיץ נוחות לבנים, עם לוגו קטן מקדימה וגדול מאחור.</p>
         <p class="hero-price">כל חולצה <strong id="hero-price">129 ש״ח</strong></p>
         <p class="arrive-note" data-late="59">📦 זמן הגעה: בדרך כלל 3 עד 4 שבועות, לפעמים קצת יותר ולפעמים פחות.</p>
-        <a class="button" href="#shirts">לראות את החולצות</a>
+        <p class="made-note" data-late="63">🧵 כל פריט מוזמן במיוחד בשבילכם</p>
+        <div class="hero-ctas">
+          <a class="button" href="#shirts">לראות את החולצות</a>
+          <a class="button ghost" href="#hats" data-late="64">לכובעים 🧢</a>
+        </div>
       </div>
+    </section>
+
+    <!-- ===== למה לקנות אצלנו ===== -->
+    <section class="trust reveal" id="trust" aria-label="למה HEXA">
+      <div class="trust-item"><span aria-hidden="true">🔒</span><h3 data-late="65">תשלום מאובטח</h3><p data-late="66">בטופס של PayPal, בלי חשבון</p></div>
+      <div class="trust-item"><span aria-hidden="true">🔁</span><h3 data-late="67">החזרה תוך 14 יום</h3><p data-late="68">לפי מדיניות ההחזרות</p></div>
+      <div class="trust-item"><span aria-hidden="true">🧵</span><h3 data-late="69">מוזמן במיוחד</h3><p data-late="70">כל פריט מוזמן בשבילכם</p></div>
+      <div class="trust-item"><span aria-hidden="true">🏠</span><h3 data-late="71">איסוף עצמי חינם</h3><p data-late="72">מראשון לציון</p></div>
     </section>
 
     <!-- ===== חולצות (הכרטיסים נבנים בקובץ script.js) ===== -->
@@ -581,6 +775,18 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
           <a class="button" href="#shirts" data-late="18">לבחור חולצות</a>
         </div>
       </div>
+    </section>
+
+    <!-- ===== השוואת מבצעים ===== -->
+    <section class="compare reveal" id="compare">
+      <h2 data-late="73">כמה חוסכים?</h2>
+      <div class="compare-grid">
+        <div class="compare-card"><h3 data-late="74">חולצה אחת</h3><p class="compare-price" data-late="115">129 ש״ח</p></div>
+        <div class="compare-card"><h3 data-late="75">2 חולצות</h3><p class="compare-price" data-late="116">229 ש״ח</p><p class="compare-save" data-late="76">חוסכים 29 ש״ח</p></div>
+        <div class="compare-card hot"><h3 data-late="77">3 חולצות</h3><p class="compare-price" data-late="117">309 ש״ח</p><p class="compare-save" data-late="78">חוסכים 78 ש״ח</p></div>
+        <div class="compare-card best"><span class="compare-tag" data-late="79">הכי משתלם</span><h3 data-late="80">3 חולצות + 3 כובעים</h3><p class="compare-price" data-late="118">549 ש״ח</p><p class="compare-save" data-late="81">חוסכים 105 ש״ח</p></div>
+      </div>
+      <p class="compare-code" data-late="82">🎟️ ויש גם קוד הנחה לחברים: HEXA10 נותן 10% הנחה בסל.</p>
     </section>
 
     <section class="shirts" id="shirts">
@@ -621,6 +827,26 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
       <h2 data-late="">כובעים לקיץ</h2>
       <p class="lead" data-late="">הלוגו רק מקדימה. מאחור יש רצועה שאפשר להדק ולשחרר.</p>
       <div class="cards" id="hat-cards"></div>
+      <details class="cap-size"><summary data-late="83">📏 איזו מידה הכובע?</summary>
+        <p data-late="84">לכובע יש מידה אחת עם רצועה מתכווננת מאחור. הוא מתאים לרוב הנערים והמבוגרים. מהדקים או משחררים את הרצועה עד שנוח.</p>
+        <p data-late="85">איך מכבסים? ביד, במים קרים, ומייבשים באוויר. לא במייבש.</p>
+      </details>
+    </section>
+
+    <!-- ===== להרכיב לוק ===== -->
+    <section class="combo reveal" id="combo">
+      <h2 data-late="86">הרכיבו לוק</h2>
+      <p class="lead" data-late="87">בוחרים חולצה וכובע, ומוסיפים את שניהם לסל בלחיצה אחת.</p>
+      <div class="combo-box">
+        <div class="combo-pics"><img id="combo-shirt-img" alt="" width="300" height="318"><img id="combo-cap-img" alt="" width="300" height="318"></div>
+        <div class="combo-form">
+          <label>חולצה<select id="combo-shirt"></select></label>
+          <label>מידה<select id="combo-size"></select></label>
+          <label>כובע<select id="combo-cap"></select></label>
+          <p class="combo-total">ביחד: <strong id="combo-total"></strong></p>
+          <button type="button" class="button" id="combo-add">להוסיף את הלוק לסל</button>
+        </div>
+      </div>
     </section>
 
     <!-- ===== איך ללבוש ===== -->
@@ -672,6 +898,34 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
     </section>
 
     <!-- ===== שאלות ותשובות ===== -->
+    <!-- ===== איך זה עובד ===== -->
+    <section class="how reveal" id="how">
+      <h2 data-late="88">איך זה עובד?</h2>
+      <ol class="how-steps">
+        <li><span aria-hidden="true">👕</span><h3 data-late="89">בוחרים</h3><p data-late="90">חולצה, כובע, צבע ומידה.</p></li>
+        <li><span aria-hidden="true">💳</span><h3 data-late="91">משלמים</h3><p data-late="92">בכרטיס אשראי, בטופס המאובטח של PayPal.</p></li>
+        <li><span aria-hidden="true">🧵</span><h3 data-late="93">מזמינים בשבילכם</h3><p data-late="94">כל פריט מוזמן במיוחד, ואז נארז בשקית של HEXA.</p></li>
+        <li><span aria-hidden="true">📦</span><h3 data-late="95">מגיע אליכם</h3><p data-late="96">בדרך כלל תוך 3 עד 4 שבועות, או באיסוף עצמי.</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== ביקורות (רק אמיתיות) ===== -->
+    <section class="reviews reveal" id="reviews">
+      <h2 data-late="97">ביקורות</h2>
+      <div class="reviews-empty">
+        <p class="reviews-stars" aria-hidden="true" data-late="119">☆☆☆☆☆</p>
+        <p data-late="98">עוד אין ביקורות, כי עוד לא התחלנו למכור. קניתם? ספרו לנו איך יצא, ונעלה את הביקורת שלכם לכאן.</p>
+        <a class="button whatsapp" target="_blank" rel="noopener" href="https://wa.me/972504687404?text=%D7%94%D7%99%D7%99%20HEXA%21%20%D7%A8%D7%A6%D7%99%D7%AA%D7%99%20%D7%9C%D7%9B%D7%AA%D7%95%D7%91%20%D7%91%D7%99%D7%A7%D7%95%D7%A8%D7%AA%3A%20" data-late="99">⭐ לשלוח ביקורת בוואטסאפ</a>
+      </div>
+    </section>
+
+    <!-- ===== תייגו אותנו ===== -->
+    <section class="ugc reveal" id="ugc">
+      <h2 data-late="100">לובשים HEXA? תייגו אותנו!</h2>
+      <p data-late="101">מצלמים, מעלים, ומתייגים את ‎@hexa286 בטיקטוק או את ‎@hexa.129 באינסטגרם, עם ‎#HEXAקיץ.</p>
+      <div class="ugc-tags"><span>#HEXAקיץ</span><span>#HEXA</span><span>#חולצהאחתקיץשלם</span></div>
+    </section>
+
     <section class="questions" id="questions">
       <div>
         <h2>שאלות ותשובות</h2>
@@ -679,7 +933,13 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
         <details><summary>כמה עולה חולצה?</summary><p>כל חולצה עולה 129 ש״ח, בכל צבע ובכל מידה. 2 חולצות ב־229 ש״ח, ו־3 חולצות ב־309 ש״ח. ויש גם מבצע לכל החברים: 3 חולצות ו־3 כובעים ב־549 ש״ח.</p></details>
         <details><summary>כמה עולה משלוח?</summary><p>המחיר תלוי במרחק מראשון לציון: עד 20 דקות נסיעה 15 ש״ח, עד 40 דקות 25 ש״ח, ויותר רחוק 40 ש״ח. כדי לבדוק, לוחצים על הכפתור "משלוח" הצהוב וכותבים את שם העיר. אפשר גם איסוף עצמי מראשון לציון, בחינם.</p></details>
         <details><summary>איך מכבסים את החולצה?</summary><p>הכי טוב הפוכה, במים קרים ועם צבעים דומים. ככה שומרים על הלוגו. תמיד בודקים גם מה כתוב על התווית.</p></details>
-        <details><summary>אפשר כבר לקנות?</summary><p>עדיין לא. הסל והתשלום באתר הם הדגמה, ולא יורד כסף.</p></details>
+        <details><summary>אפשר כבר לקנות?</summary><p>ההשקה היא ב־20 בינואר. עד אז התשלום באתר הוא במצב בדיקה, ולא יורד כסף.</p></details>
+        <details><summary data-late="102">תוך כמה זמן זה מגיע?</summary><p data-late="103">בדרך כלל תוך 3 עד 4 שבועות מההזמנה. לפעמים קצת יותר ולפעמים פחות. בעמוד התודה ובסל רואים גם צפי הגעה.</p></details>
+        <details><summary data-late="104">למה לוקח 3 עד 4 שבועות?</summary><p data-late="105">כי כל פריט מוזמן במיוחד בשבילכם אחרי שאתם קונים. ככה אין מלאי שנזרק, והמחיר נשאר נמוך.</p></details>
+        <details><summary data-late="106">אפשר להחליף מידה?</summary><p data-late="107">כן. כותבים לנו בוואטסאפ תוך 14 יום מקבלת החבילה, והפריט צריך להיות חדש, לא כבוס ועם התווית. כל הפרטים במדיניות ההחזרות למטה.</p></details>
+        <details><summary data-late="108">איך משלמים?</summary><p data-late="109">בכרטיס אשראי או דביט, בטופס המאובטח של PayPal. לא צריך חשבון PayPal, ואנחנו לא רואים את פרטי הכרטיס.</p></details>
+        <details><summary data-late="110">אפשר לשלוח כמתנה?</summary><p data-late="111">בטח! בסל מסמנים "🎁 זו מתנה" ואפשר לכתוב הקדשה קצרה. נצרף אותה לחבילה.</p></details>
+        <details><summary data-late="112">איך יודעים מתי ההזמנה מגיעה?</summary><p data-late="113">אחרי התשלום מקבלים מספר הזמנה. אפשר לכתוב לנו בוואטסאפ עם המספר, ונעדכן איפה החבילה.</p></details>
         <details><summary>התמונות אמיתיות?</summary><p>התמונות הן הדמיה במחשב. כשיהיו חולצות מודפסות, נצלם אותן.</p></details>
       </div>
     </section>
@@ -732,6 +992,7 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
         <button type="button" class="button" id="call">להתקשר</button>
         <p class="message" id="call-message" role="status"></p>
       </div>
+      <div class="reply-time">⏰ בדרך כלל עונים תוך כמה שעות.</div>
       <div class="contact-buttons">
         <a class="button call-now" href="tel:0504687404" data-late="55">📞 להתקשר עכשיו</a>
 <details class="wa-menu"><summary class="button whatsapp" data-late="54">💬 לכתוב לנו בוואטסאפ</summary>
@@ -751,7 +1012,79 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
 
   </main>
 
-  <footer>HEXA · הכתובת עוברת רק עם ההזמנה · תמונות המוצרים הן הדמיה</footer>
+  <footer>
+    <div class="foot-cols">
+      <div><strong>HEXA</strong><span>חולצה אחת. קיץ שלם.</span><span>ראשון לציון</span></div>
+      <div><strong>מידע</strong><button type="button" class="link" data-legal="returns">מדיניות החזרות</button><button type="button" class="link" data-legal="terms">תקנון</button><button type="button" class="link" data-legal="privacy">פרטיות</button><button type="button" class="link" data-legal="a11y">הצהרת נגישות</button></div>
+      <div><strong>עקבו אחרינו</strong><a href="https://www.tiktok.com/@hexa286" target="_blank" rel="noopener">טיקטוק</a><a href="https://www.instagram.com/hexa.129/" target="_blank" rel="noopener">אינסטגרם</a><a href="#contact">יצירת קשר</a></div>
+    </div>
+    <p class="foot-line">© 2026 HEXA · הכתובת עוברת רק עם ההזמנה · תמונות המוצרים הן הדמיה</p>
+  </footer>
+
+  <!-- ===== חזרה למעלה + הודעה קטנה ===== -->
+  <button type="button" class="to-top" id="to-top" aria-label="חזרה למעלה" hidden="">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden=""></div>
+
+  <!-- ===== מועדפים ===== -->
+  <dialog id="favs" aria-labelledby="favs-title">
+    <button type="button" class="close" data-close="" aria-label="סגירה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg></button>
+    <h2 id="favs-title">❤️ המועדפים שלי</h2>
+    <div id="favs-list"></div>
+  </dialog>
+
+  <!-- ===== עמודי מידע ===== -->
+  <dialog id="legal" aria-labelledby="legal-title">
+    <button type="button" class="close" data-close="" aria-label="סגירה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg></button>
+    <div id="legal-body"></div>
+  </dialog>
+  <template id="legal-returns">
+    <h2 id="legal-title">מדיניות החזרות וביטולים</h2>
+    <p>רוצים לבטל או להחזיר? אין בעיה. ככה זה עובד:</p>
+    <ul>
+      <li><strong>ביטול לפני שהזמנו מהספק:</strong> כותבים לנו בוואטסאפ, ומחזירים את כל הכסף.</li>
+      <li><strong>החזרה או החלפה:</strong> תוך 14 יום מקבלת החבילה. הפריט צריך להיות חדש, לא כבוס ולא משומש, ועם התווית.</li>
+      <li><strong>החזר כסף:</strong> מחזירים לאותו כרטיס ששילמתם בו, אחרי שהפריט חזר אלינו.</li>
+      <li><strong>משלוח ההחזרה:</strong> אפשר להחזיר באיסוף בראשון לציון בחינם. אם שולחים בדואר, דמי המשלוח על הלקוח, חוץ ממקרה שבו הפריט הגיע פגום או לא נכון.</li>
+      <li><strong>פריט פגום או לא נכון?</strong> שלחו לנו תמונה בוואטסאפ, ונחליף או נחזיר את הכסף על חשבוננו.</li>
+    </ul>
+    <p class="legal-note">החוק בישראל (חוק הגנת הצרכן) קובע עוד זכויות לביטול עסקה. אם יש סתירה, החוק קובע.</p>
+  </template>
+  <template id="legal-terms">
+    <h2 id="legal-title">תקנון</h2>
+    <ul>
+      <li><strong>מי אנחנו:</strong> HEXA, מותג חולצות וכובעים קטן מראשון לציון.</li>
+      <li><strong>מחירים:</strong> המחירים באתר בשקלים. המחיר הקובע הוא המחיר בסל ברגע התשלום.</li>
+      <li><strong>תשלום:</strong> בכרטיס אשראי או דביט דרך PayPal.</li>
+      <li><strong>זמן הגעה:</strong> כל פריט מוזמן במיוחד, ולכן זה לוקח בדרך כלל 3 עד 4 שבועות. לפעמים יותר ולפעמים פחות.</li>
+      <li><strong>משלוח:</strong> לפי המרחק מראשון לציון: 15, 25 או 40 ש״ח. איסוף עצמי חינם. אין משלוח לאילת, לערבה וליישובים שליד עזה.</li>
+      <li><strong>אזל מהספק?</strong> אם פריט כבר לא זמין, נודיע לכם ונחזיר את כל הכסף.</li>
+      <li><strong>תמונות:</strong> תמונות המוצרים באתר הן הדמיה. הצבע במציאות יכול להיות קצת שונה.</li>
+      <li><strong>יצירת קשר:</strong> בוואטסאפ או בטלפון 050-4687404.</li>
+    </ul>
+  </template>
+  <template id="legal-privacy">
+    <h2 id="legal-title">פרטיות</h2>
+    <ul>
+      <li>האתר לא משתמש בעוגיות מעקב ולא בפרסומות.</li>
+      <li>את פרטי הכרטיס מקלידים רק בטופס של PayPal. אנחנו לא רואים ולא שומרים אותם.</li>
+      <li>הכתובת שכותבים בסל עוברת רק אלינו, יחד עם ההזמנה, כדי שנדע לאן לשלוח.</li>
+      <li>הסל, המועדפים והשפה נשמרים רק בדפדפן שלכם, במכשיר שלכם.</li>
+      <li>לא מוכרים ולא מעבירים פרטים לאף אחד.</li>
+    </ul>
+  </template>
+  <template id="legal-a11y">
+    <h2 id="legal-title">הצהרת נגישות</h2>
+    <p>אנחנו רוצים שכולם יוכלו לקנות ב־HEXA, ולכן עשינו באתר כמה דברים:</p>
+    <ul>
+      <li>אפשר לגלוש עם המקלדת בלבד, ויש קישור "דלגו לתוכן" בהתחלה.</li>
+      <li>לכל תמונה יש תיאור לקוראי מסך.</li>
+      <li>האתר מכבד את ההגדרה "הפחתת תנועה" במכשיר.</li>
+      <li>הטקסט ברור, בניגודיות טובה, ואפשר להגדיל אותו בדפדפן.</li>
+      <li>האתר זמין בעברית, אנגלית, רוסית וערבית.</li>
+    </ul>
+    <p>מצאתם בעיה? כתבו לנו בוואטסאפ או התקשרו ל־050-4687404, ונתקן.</p>
+    <p class="legal-note">עודכן בדצמבר 2026.</p>
+  </template>
 
   <!-- ===== כפתור וחלון משלוח ===== -->
   <button type="button" class="ship-button" id="open-ship">
@@ -818,6 +1151,15 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
       <div id="cart-items"></div>
       <button type="button" class="clear-cart" id="clear-cart" hidden="">🗑 מחק הכל</button>
       <p class="total deal-line" id="deal-line" hidden=""><span>הנחת מבצע</span> <span id="deal-off"></span></p>
+      <p class="total deal-line" id="code-line" hidden=""><span>קוד HEXA10 (10%)</span> <span id="code-off"></span></p>
+      <p class="upsell" id="upsell" role="status" hidden=""></p>
+      <div class="cross" id="cross" hidden=""><p class="cross-title">🧢 כובע מתאים? רק 89 ש״ח</p><div class="cross-caps" id="cross-caps"></div></div>
+      <details class="promo"><summary>🎟️ יש לכם קוד הנחה?</summary>
+        <div class="promo-row"><input id="promo-input" maxlength="12" autocomplete="off" placeholder="לדוגמה: HEXA10" aria-label="קוד הנחה"><button type="button" id="promo-apply">להפעיל</button></div>
+        <p class="promo-msg" id="promo-msg" role="status"></p>
+      </details>
+      <div class="gift-box"><label class="gift"><input type="checkbox" id="gift"> 🎁 זו מתנה</label>
+        <input id="gift-note" maxlength="60" placeholder="הקדשה קצרה (לא חובה)" aria-label="הקדשה" hidden=""></div>
       <div class="cart-ship">
         <h3>איך מקבלים?</h3>
         <div class="ship-ways two" id="cart-ways" role="group" aria-label="איך מקבלים?">
@@ -849,6 +1191,7 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
       <p class="total ship-line"><span id="cart-ship-name"></span> <span id="cart-ship-price"></span></p>
       <p class="total">סך הכול <strong id="cart-total"></strong></p>
       <p class="arrive-note cart-arrive" data-late="60">📦 זמן הגעה: בדרך כלל 3 עד 4 שבועות, לפעמים קצת יותר ולפעמים פחות.</p>
+      <p class="eta" id="cart-eta"></p>
       <button type="button" class="button" id="to-pay">לתשלום</button>
     </section>
 
@@ -888,13 +1231,15 @@ input.need{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.1
         <a class="button social tiktok" href="https://www.tiktok.com/@hexa286" target="_blank" rel="noopener">טיקטוק</a>
         <a class="button social instagram" href="https://www.instagram.com/hexa.129/" target="_blank" rel="noopener">אינסטגרם</a>
       </div>
+      <p class="eta" id="done-eta"></p>
+      <div class="thanks-tools"><button type="button" class="button plain" id="copy-order">📋 להעתיק את מספר ההזמנה</button><button type="button" class="button plain" id="print-order">🖨 לשמור / להדפיס</button></div>
       <p class="thanks-help">שאלה על ההזמנה? כתבו לנו בוואטסאפ ותציינו את מספר ההזמנה.</p>
       <button type="button" class="button plain" id="finish">חזרה לאתר</button>
     </section>
   </dialog>
 
   <!-- השינויים שעושים במצב אדמין נשמרים כאן -->
-  <script type="application/json" id="admin-data">{"texts":{"26":"","27":"","33":"0504687404","34":""},"time":1798125045025,"build":55,"colors":{"sea":"#d8eedf"},"moves":{"t28":{"x":-0.02963841138114997,"y":0.02608182010526267},"t29":{"x":-0.01896858328393598,"y":0.023117960877296978},"t36":{"x":0.0023710729104919974,"y":-0.012448132780082987},"t37":{"x":0.004149377593360996,"y":-0.01363365114547829},"t32":{"x":-0.006520450503852994,"y":-0.03141671606401897},"t33":{"x":0.040900971526285565,"y":-0.026674461703930785,"size":1.771561000000001},"contact:2":{"x":-0.015411973918197985,"y":0.004149413773062389},"#call":{"x":-0.05631301780388635,"y":-0.07350318786584915}},"gone":["contact:3","contact:4","contact:2"],"goneNames":{"contact:3":"050-XXX-XXXX","contact:4":"מספר לדוגמה","contact:2":"להתקשר זה מספר לדוגמה, אז לא מתב"},"js":"// לחיצה על המספר מתקשרת\nconst line = document.querySelector(\"#contact > p\");\nconst digits = line.innerText.replace(/\\D/g, \"\");\nif (digits.length >= 9 && !line.querySelector(\"a\")) {\n  const link = document.createElement(\"a\");\n  link.href = \"tel:\" + digits;\n  link.textContent = line.textContent;\n  line.replaceChildren(link);\n}\n","public":true,"css":"/* קישוט למספר הטלפון */\n#contact > p { position: relative; display: inline-flex; align-items: center; gap: 18px; margin-top: 30px; padding: 12px 34px 12px 12px; direction: ltr; font-size: 22px; font-weight: 800; letter-spacing: .09em; color: #fff;\n  background: radial-gradient(circle at 18% 0%, #3a434a 0, transparent 55%), linear-gradient(135deg, #2a3137, #14181b); border-radius: 999px;\n  box-shadow: inset 0 0 0 2px rgba(255, 224, 138, .55), 0 6px 0 var(--sun), 0 18px 30px -12px rgba(29, 34, 38, .55); transition: transform .2s, box-shadow .2s; }\n#contact > p:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 2px var(--sun), 0 9px 0 var(--sun), 0 24px 34px -12px rgba(29, 34, 38, .6); }\n/* האייקון: משושה צהוב, כמו בלוגו */\n#contact > p::before { content: \"\"; flex: none; width: 50px; height: 56px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);\n  background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%231d2226%22%20d%3D%22M6.6%2010.8a15.1%2015.1%200%200%200%206.6%206.6l2.2-2.2a1%201%200%200%201%201-.25%2011.4%2011.4%200%200%200%203.6.57%201%201%200%200%201%201%201V20a1%201%200%200%201-1%201A17%2017%200%200%201%203%204a1%201%200%200%201%201-1h3.5a1%201%200%200%201%201%201c0%201.25.2%202.45.57%203.57a1%201%200%200%201-.25%201z%22/%3E%3C/svg%3E\") center / 24px no-repeat, linear-gradient(160deg, #fff1bd, var(--sun) 55%, #f1c34e); animation: ring 2.6s ease-in-out infinite; }\n/* משושים קטנים מקשטים בצד */\n#contact > p::after { content: \"\"; position: absolute; right: -58px; top: 50%; width: 52px; height: 36px; translate: 0 -50%; background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffe08a%22%20stroke-width%3D%222.4%22%3E%3Cpath%20d%3D%22M14%204l10%206v12l-10%206-10-6V10z%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M40%2014l8%204.6v9.2L40%2032.4l-8-4.6v-9.2z%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M53%203l5%202.9v5.8L53%2014.6l-5-2.9V5.9z%22%20opacity%3D%22.35%22/%3E%3C/g%3E%3C/svg%3E\") center / contain no-repeat; }\n#contact > p a { color: inherit; text-decoration: none; }\n#contact > p a:hover { color: var(--sun); }\n@keyframes ring { 0%, 70%, 100% { rotate: 0deg; } 75% { rotate: -12deg; } 80% { rotate: 10deg; } 85% { rotate: -8deg; } 90% { rotate: 5deg; } }\n@media (prefers-reduced-motion: reduce) { #contact > p::before { animation: none; } #contact > p { transition: none; } }\n@media (max-width: 600px) { #contact > p::after { display: none; } }\n","file":""}</script>
+  <script type="application/json" id="admin-data">{"texts":{"26":"","27":"","33":"0504687404","34":""},"time":1798151084853,"build":156,"colors":{"sea":"#d8eedf"},"moves":{"t28":{"x":-0.02963841138114997,"y":0.02608182010526267},"t29":{"x":-0.01896858328393598,"y":0.023117960877296978},"t36":{"x":0.0023710729104919974,"y":-0.012448132780082987},"t37":{"x":0.004149377593360996,"y":-0.01363365114547829},"t32":{"x":-0.006520450503852994,"y":-0.03141671606401897},"t33":{"x":0.040900971526285565,"y":-0.026674461703930785,"size":1.771561000000001},"contact:2":{"x":-0.015411973918197985,"y":0.004149413773062389},"#call":{"x":-0.05631301780388635,"y":-0.07350318786584915}},"gone":["contact:3","contact:4","contact:2"],"goneNames":{"contact:3":"050-XXX-XXXX","contact:4":"מספר לדוגמה","contact:2":"להתקשר זה מספר לדוגמה, אז לא מתב"},"js":"// לחיצה על המספר מתקשרת\nconst line = document.querySelector(\"#contact > p\");\nconst digits = line.innerText.replace(/\\D/g, \"\");\nif (digits.length >= 9 && !line.querySelector(\"a\")) {\n  const link = document.createElement(\"a\");\n  link.href = \"tel:\" + digits;\n  link.textContent = line.textContent;\n  line.replaceChildren(link);\n}\n","public":true,"css":"/* קישוט למספר הטלפון */\n#contact > p { position: relative; display: inline-flex; align-items: center; gap: 18px; margin-top: 30px; padding: 12px 34px 12px 12px; direction: ltr; font-size: 22px; font-weight: 800; letter-spacing: .09em; color: #fff;\n  background: radial-gradient(circle at 18% 0%, #3a434a 0, transparent 55%), linear-gradient(135deg, #2a3137, #14181b); border-radius: 999px;\n  box-shadow: inset 0 0 0 2px rgba(255, 224, 138, .55), 0 6px 0 var(--sun), 0 18px 30px -12px rgba(29, 34, 38, .55); transition: transform .2s, box-shadow .2s; }\n#contact > p:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 2px var(--sun), 0 9px 0 var(--sun), 0 24px 34px -12px rgba(29, 34, 38, .6); }\n/* האייקון: משושה צהוב, כמו בלוגו */\n#contact > p::before { content: \"\"; flex: none; width: 50px; height: 56px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);\n  background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20fill%3D%22%231d2226%22%20d%3D%22M6.6%2010.8a15.1%2015.1%200%200%200%206.6%206.6l2.2-2.2a1%201%200%200%201%201-.25%2011.4%2011.4%200%200%200%203.6.57%201%201%200%200%201%201%201V20a1%201%200%200%201-1%201A17%2017%200%200%201%203%204a1%201%200%200%201%201-1h3.5a1%201%200%200%201%201%201c0%201.25.2%202.45.57%203.57a1%201%200%200%201-.25%201z%22/%3E%3C/svg%3E\") center / 24px no-repeat, linear-gradient(160deg, #fff1bd, var(--sun) 55%, #f1c34e); animation: ring 2.6s ease-in-out infinite; }\n/* משושים קטנים מקשטים בצד */\n#contact > p::after { content: \"\"; position: absolute; right: -58px; top: 50%; width: 52px; height: 36px; translate: 0 -50%; background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2060%2040%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffe08a%22%20stroke-width%3D%222.4%22%3E%3Cpath%20d%3D%22M14%204l10%206v12l-10%206-10-6V10z%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M40%2014l8%204.6v9.2L40%2032.4l-8-4.6v-9.2z%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M53%203l5%202.9v5.8L53%2014.6l-5-2.9V5.9z%22%20opacity%3D%22.35%22/%3E%3C/g%3E%3C/svg%3E\") center / contain no-repeat; }\n#contact > p a { color: inherit; text-decoration: none; }\n#contact > p a:hover { color: var(--sun); }\n@keyframes ring { 0%, 70%, 100% { rotate: 0deg; } 75% { rotate: -12deg; } 80% { rotate: 10deg; } 85% { rotate: -8deg; } 90% { rotate: 5deg; } }\n@media (prefers-reduced-motion: reduce) { #contact > p::before { animation: none; } #contact > p { transition: none; } }\n@media (max-width: 600px) { #contact > p::after { display: none; } }\n","file":""}</script>
   <script>const cleanPage = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;</script><script>// נוצר אוטומטית: כל היישובים, מחולקים לפי מחיר שליח לפי מרחק (בערך)
 // מחירון "שליחות בזמן", ינואר 2026, חבילה עד 1 ק"ג. אלה מחירי "החל מ-"
 const placesByPrice = {
@@ -926,7 +1271,7 @@ const shirts = [
 
 // המידות שאפשר לבחור
 // ===== שינויים ממצב אדמין =====
-const buildNumber = 55;
+const buildNumber = 156;
 let admin = JSON.parse(document.getElementById("admin-data").textContent);
 const isPublic = Boolean(admin.public);
 try {
@@ -1174,7 +1519,12 @@ function drawCart() {
   const dealOff = shirtCount * 129 + capCount * capPrice - bestAll;
   document.getElementById("deal-line").hidden = dealOff === 0;
   document.getElementById("deal-off").textContent = "−" + dealOff + " ש״ח";
-  const shirtsTotal = cart.reduce((sum, item) => sum + item.shirt.price * item.count, 0) - dealOff;
+  const subtotal = cart.reduce((sum, item) => sum + item.shirt.price * item.count, 0) - dealOff;
+  // קוד הנחה HEXA10: 10% מהמוצרים (לא מהמשלוח)
+  const codeOff = window.promoOn && cart.length ? Math.round(subtotal * 0.1) : 0;
+  document.getElementById("code-line").hidden = codeOff === 0;
+  document.getElementById("code-off").textContent = "−" + codeOff + " ש״ח";
+  const shirtsTotal = subtotal - codeOff;
   const total = shirtsTotal + (cart.length && delivery ? delivery.price : 0);
   document.getElementById("cart-ship-name").textContent = delivery ? (delivery.way === "pickup" ? wayNames.pickup : "משלוח ל" + delivery.city) : "משלוח";
   document.getElementById("cart-ship-price").textContent = delivery ? (delivery.price ? delivery.price + " ש״ח" : "חינם") : "עוד לא נבחר";
@@ -1186,7 +1536,8 @@ function drawCart() {
   document.getElementById("clear-cart").hidden = cart.length === 0;
 
   const list = document.getElementById("cart-items");
-  list.innerHTML = cart.length ? "" : "<p>הסל ריק. בחרו חולצה ומידה כדי להתחיל.</p>";
+  list.innerHTML = cart.length ? "" : '<div class="cart-empty"><p>הסל ריק 🛒</p><p>מה בא לכם?</p><a class="button" href="#shirts" data-close-shop>לחולצות 👕</a> <a class="button ghost" href="#hats" data-close-shop>לכובעים 🧢</a></div>';
+  list.querySelectorAll("[data-close-shop]").forEach(a => a.addEventListener("click", () => shop.close()));
   cart.forEach(item => {
     const row = document.createElement("div");
     row.className = "cart-row";
@@ -1306,7 +1657,7 @@ async function startPayPal() {
     createOrder: (data, actions) => actions.order.create({
       intent: "CAPTURE",
       purchase_units: [{
-        description: ("HEXA: " + items).slice(0, 127),
+        description: ("HEXA: " + items + (window.giftNote ? " | 🎁 " + window.giftNote : "")).slice(0, 127),
         custom_id: (address ? "משלוח: " + address : "איסוף עצמי").slice(0, 127),
         amount: { currency_code: "ILS", value: orderTotal().toFixed(2) }
       }],
@@ -1319,6 +1670,7 @@ async function startPayPal() {
     }),
     onApprove: (data, actions) => actions.order.capture().then(order => {
       const id = order.id || data.orderID;
+      window.lastOrderId = id;
       // רשימת מה שנקנה, לעמוד התודה
       const doneItems = document.getElementById("done-items");
       doneItems.innerHTML = "";
@@ -2001,6 +2353,249 @@ document.addEventListener("click", event => {
   requestAnimationFrame(step);
 });
 </script>
+<script>// ===== תוספות של גרסה 2 =====
+(function () {
+  const $ = id => document.getElementById(id);
+  const store = {
+    get(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } },
+    set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* בלי שמירה */ } }
+  };
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // ---- הודעה קטנה למטה ----
+  let toastTimer;
+  function toast(html) {
+    const box = $("toast");
+    box.innerHTML = html;
+    box.hidden = false;
+    box.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { box.classList.remove("show"); setTimeout(() => (box.hidden = true), 300); }, 3200);
+  }
+  window.hexaToast = toast;
+
+  // ---- ספירה לאחור להשקה (20 בינואר) ----
+  const launch = new Date("2027-01-20T00:00:00+02:00");
+  function drawLaunch() {
+    const days = Math.ceil((launch - Date.now()) / 86400000);
+    $("launch-count").textContent = days > 1 ? `🚀 ההשקה בעוד ${days} ימים` : days === 1 ? "🚀 ההשקה מחר!" : "🎉 השקנו!";
+  }
+  drawLaunch();
+  setInterval(drawLaunch, 3600000);
+
+  // ---- פס התקדמות וכפתור חזרה למעלה ----
+  const bar = $("scroll-progress"), top = $("to-top");
+  function onScroll() {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+    top.hidden = scrollY < 700;
+  }
+  addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  top.addEventListener("click", () => scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }));
+
+  // ---- אנימציה עדינה כשחלקים נכנסים למסך ----
+  const reveals = document.querySelectorAll(".reveal");
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    const seen = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add("in"); seen.unobserve(entry.target); }
+    }), { threshold: 0.12 });
+    reveals.forEach(el => seen.observe(el));
+  } else reveals.forEach(el => el.classList.add("in"));
+
+  // ---- הודעה כשמוסיפים לסל ----
+  document.addEventListener("click", e => {
+    const add = e.target.closest(".card .add, #combo-add");
+    if (!add || add.disabled) return;
+    setTimeout(() => toast('✓ נוסף לסל <button type="button" class="toast-link" id="toast-cart">לסל</button>'), 0);
+  });
+  document.addEventListener("click", e => {
+    if (e.target.id === "toast-cart") $("open-cart").click();
+  });
+
+  // ---- מועדפים ❤️ ----
+  let favs = store.get("hexa-favs", []);
+  const findShirt = id => shirts.find(s => s.id === id);
+  function drawFavs() {
+    $("fav-count").textContent = favs.length;
+    document.querySelectorAll(".fav-heart").forEach(btn => {
+      const on = favs.includes(btn.dataset.id);
+      btn.setAttribute("aria-pressed", on);
+      btn.textContent = on ? "❤️" : "🤍";
+    });
+    const list = $("favs-list");
+    list.innerHTML = favs.length ? "" : '<p class="favs-empty">עוד אין מועדפים. לוחצים על 🤍 ליד חולצה או כובע.</p>';
+    favs.map(findShirt).filter(Boolean).forEach(shirt => {
+      const row = document.createElement("div");
+      row.className = "fav-row";
+      row.innerHTML = `<img src="${pictures[shirt.id + "-front"]}" alt="" width="80" height="85"><div><strong>${shirt.name}</strong><br>${shirt.price} ש״ח</div><button type="button" class="button small">לראות</button><button type="button" class="fav-remove" aria-label="להוריד מהמועדפים">✕</button>`;
+      row.querySelector(".button").addEventListener("click", () => {
+        $("favs").close();
+        document.querySelector(`.card[data-id="${shirt.id}"]`)?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+      });
+      row.querySelector(".fav-remove").addEventListener("click", () => toggleFav(shirt.id));
+      list.append(row);
+    });
+  }
+  function toggleFav(id) {
+    favs = favs.includes(id) ? favs.filter(f => f !== id) : [...favs, id];
+    store.set("hexa-favs", favs);
+    drawFavs();
+  }
+  document.querySelectorAll(".card[data-id]").forEach(card => {
+    const id = card.dataset.id, shirt = findShirt(id);
+    if (!shirt) return;
+    const heart = document.createElement("button");
+    heart.type = "button";
+    heart.className = "fav-heart";
+    heart.dataset.id = id;
+    heart.setAttribute("aria-label", "למועדפים: " + shirt.name);
+    heart.addEventListener("click", e => { e.stopPropagation(); toggleFav(id); });
+    card.prepend(heart);
+    // שיתוף בוואטסאפ
+    const share = document.createElement("a");
+    share.className = "share-link";
+    share.target = "_blank";
+    share.rel = "noopener";
+    share.href = "https://wa.me/?text=" + encodeURIComponent(`תראה את ה${shirt.name} של HEXA 😍 ${shirt.price} ש״ח: https://sgalili.github.io/HEXA/#${shirt.hat ? "hats" : "shirts"}`);
+    share.textContent = "📤 לשתף";
+    card.querySelector(".message")?.before(share);
+  });
+  $("open-favs").addEventListener("click", () => { drawFavs(); $("favs").showModal(); });
+  drawFavs();
+
+  // ---- חלונות: סגירה ----
+  document.querySelectorAll("dialog [data-close]").forEach(btn => btn.addEventListener("click", () => btn.closest("dialog").close()));
+  document.querySelectorAll("#favs, #legal").forEach(d => d.addEventListener("click", e => { if (e.target === d) d.close(); }));
+
+  // ---- עמודי מידע: החזרות, תקנון, פרטיות, נגישות ----
+  document.addEventListener("click", e => {
+    const btn = e.target.closest("[data-legal]");
+    if (!btn) return;
+    const tpl = $("legal-" + btn.dataset.legal);
+    $("legal-body").replaceChildren(tpl.content.cloneNode(true));
+    $("legal").showModal();
+  });
+  // קישור מהשאלות למדיניות
+  document.querySelectorAll("#questions p").forEach(p => {
+    if (p.textContent.includes("מדיניות ההחזרות")) {
+      const more = document.createElement("button");
+      more.type = "button"; more.className = "link"; more.dataset.legal = "returns"; more.textContent = "למדיניות ההחזרות ←";
+      p.after(more);
+    }
+  });
+
+  // ---- הרכיבו לוק: חולצה + כובע ----
+  const comboShirt = $("combo-shirt"), comboSize = $("combo-size"), comboCap = $("combo-cap");
+  shirts.forEach(s => (s.hat ? comboCap : comboShirt).append(new Option(s.name, s.id)));
+  const firstSelect = document.querySelector("#cards .card select");
+  if (firstSelect) [...firstSelect.options].forEach(o => comboSize.append(new Option(o.textContent.split(" · ")[0], o.value)));
+  comboSize.value = [...comboSize.options].find(o => o.value.includes("M"))?.value || comboSize.value;
+  function drawCombo() {
+    const s = findShirt(comboShirt.value), c = findShirt(comboCap.value);
+    $("combo-shirt-img").src = pictures[s.id + "-front"]; $("combo-shirt-img").alt = s.name;
+    $("combo-cap-img").src = pictures[c.id + "-front"]; $("combo-cap-img").alt = c.name;
+    $("combo-total").textContent = (s.price + c.price) + " ש״ח";
+  }
+  [comboShirt, comboCap].forEach(sel => sel.addEventListener("change", drawCombo));
+  drawCombo();
+  $("combo-add").addEventListener("click", () => {
+    [[findShirt(comboShirt.value), comboSize.value], [findShirt(comboCap.value), "ONE"]].forEach(([shirt, size]) => {
+      const same = cart.find(item => item.shirt === shirt && item.size === size);
+      if (same) same.count++; else cart.push({ shirt, size, count: 1 });
+    });
+    drawCart();
+  });
+
+  // ---- קוד הנחה ----
+  window.promoOn = store.get("hexa-promo", false);
+  function applyPromo() {
+    const code = $("promo-input").value.trim().toUpperCase();
+    if (code === "HEXA10") {
+      window.promoOn = true; store.set("hexa-promo", true);
+      $("promo-msg").textContent = "✓ הקוד הופעל: 10% הנחה על המוצרים";
+      $("promo-msg").className = "promo-msg ok";
+    } else {
+      $("promo-msg").textContent = code ? "הקוד הזה לא קיים 🤔" : "כתבו קוד קודם";
+      $("promo-msg").className = "promo-msg no";
+    }
+    drawCart();
+  }
+  $("promo-apply").addEventListener("click", applyPromo);
+  $("promo-input").addEventListener("keydown", e => { if (e.key === "Enter") applyPromo(); });
+  if (window.promoOn) { $("promo-input").value = "HEXA10"; $("promo-msg").textContent = "✓ הקוד הופעל: 10% הנחה על המוצרים"; $("promo-msg").className = "promo-msg ok"; }
+
+  // ---- מתנה ----
+  $("gift").addEventListener("change", () => { $("gift-note").hidden = !$("gift").checked; window.giftNote = $("gift").checked ? ($("gift-note").value.trim() || "מתנה") : ""; });
+  $("gift-note").addEventListener("input", () => { window.giftNote = $("gift").checked ? ($("gift-note").value.trim() || "מתנה") : ""; });
+
+  // ---- צפי הגעה ----
+  const fmt = d => d.toLocaleDateString("he-IL", { day: "numeric", month: "numeric" });
+  function etaText() {
+    const a = new Date(Date.now() + 21 * 86400000), b = new Date(Date.now() + 28 * 86400000);
+    return `🗓 צפי הגעה: בערך בין ${fmt(a)} ל־${fmt(b)}`;
+  }
+
+  // ---- הצעות בסל: עוד חולצה למבצע, כובע מתאים ----
+  const baseDraw = drawCart;
+  drawCart = function () {
+    baseDraw();
+    const shirtCount = cart.reduce((n, i) => n + (i.shirt.hat ? 0 : i.count), 0);
+    const capCount = cart.reduce((n, i) => n + (i.shirt.hat ? i.count : 0), 0);
+    const up = $("upsell");
+    let msg = "";
+    if (shirtCount === 1) msg = "💡 עוד חולצה אחת, ושתיהן ב־229 ש״ח במקום 258!";
+    else if (shirtCount === 2) msg = "💡 עוד חולצה אחת, ושלושתן ב־309 ש״ח במקום 387!";
+    else if (shirtCount >= 3 && capCount < 3 && shirtCount % 3 === 0) msg = (3 - capCount === 1 ? "💡 עוד כובע אחד" : `💡 עוד ${3 - capCount} כובעים`) + ", וזה מבצע לכל החברים: 3 חולצות + 3 כובעים ב־549 ש״ח!";
+    up.textContent = msg; up.hidden = !msg;
+    const cross = $("cross");
+    cross.hidden = !(shirtCount > 0 && capCount === 0);
+    if (!cross.hidden && !$("cross-caps").children.length) {
+      shirts.filter(s => s.hat).forEach(cap => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "cross-cap";
+        b.innerHTML = `<img src="${pictures[cap.id + "-front"]}" alt="" width="64" height="68"><span>${cap.name.replace("כובע ", "")}</span>`;
+        b.setAttribute("aria-label", "להוסיף " + cap.name);
+        b.addEventListener("click", () => { cart.push({ shirt: cap, size: "ONE", count: 1 }); drawCart(); toast("✓ " + cap.name + " נוסף לסל"); });
+        $("cross-caps").append(b);
+      });
+    }
+    $("cart-eta").textContent = cart.length ? etaText() : "";
+    $("done-eta").textContent = etaText();
+  };
+  drawCart();
+
+  // ---- עמוד תודה: להעתיק ולהדפיס ----
+  $("copy-order").addEventListener("click", async () => {
+    const id = window.lastOrderId || "";
+    try { await navigator.clipboard.writeText(id); toast("📋 מספר ההזמנה הועתק"); } catch { toast("מספר ההזמנה: " + id); }
+  });
+  $("print-order").addEventListener("click", () => {
+    document.body.classList.add("printing-order");
+    print();
+    setTimeout(() => document.body.classList.remove("printing-order"), 500);
+  });
+
+  // ---- עדכון "על המותג" למבצע החדש ----
+  document.querySelectorAll("#about li").forEach(li => {
+    if (li.textContent.includes("ו־3 ב־309 ש״ח")) li.lastChild.textContent = li.lastChild.textContent.replace("ו־3 ב־309 ש״ח.", "3 ב־309 ש״ח, ו־3 חולצות + 3 כובעים ב־549 ש״ח.");
+  });
+})();
+
+// ---- תפריט בטלפון ----
+(function () {
+  const btn = document.getElementById("menu-toggle"), nav = document.getElementById("main-nav");
+  btn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open);
+    btn.textContent = open ? "✕ לסגור" : "☰ תפריט";
+    window.dispatchEvent(new Event("resize"));
+  });
+  nav.addEventListener("click", e => {
+    if (e.target.closest("a") && nav.classList.contains("open")) btn.click();
+  });
+})();
+</script>
 <script>// ===== שפות: עברית, English, Русский, العربية =====
 // האתר כתוב בעברית. כשבוחרים שפה אחרת, כל טקסט בעברית מוחלף בתרגום שלו.
 // # = מספר, @ = מידה (כמו 8 / XS), % = שם של מוצר. הם נשמרים כמו שהם.
@@ -2096,6 +2691,109 @@ document.addEventListener("click", event => {
     ["צריך לכתוב רחוב, כדי שנדע לאן לשלוח 👆", "Please enter a street so we know where to deliver 👆", "Укажите улицу, чтобы мы знали, куда доставить 👆", "اكتبوا اسم الشارع لنعرف إلى أين نرسل 👆"],
     ["צריך לכתוב מספר בית 👆", "Please enter a house number 👆", "Укажите номер дома 👆", "اكتبوا رقم المنزل 👆"],
     ["הכתובת נשלחת רק ל־HEXA יחד עם ההזמנה, כדי שנדע לאן לשלוח.", "The address is sent only to HEXA with the order, so we know where to deliver.", "Адрес отправляется только HEXA вместе с заказом, чтобы мы знали, куда доставить.", "يُرسل العنوان إلى HEXA فقط مع الطلب لنعرف إلى أين نرسل."],
+    ["דלגו לתוכן", "Skip to content", "Перейти к содержимому", "انتقل إلى المحتوى"],
+    ["🏠 איסוף עצמי חינם", "🏠 Free pickup", "🏠 Бесплатный самовывоз", "🏠 استلام ذاتي مجاني"],
+    ["📦 משלוח מ־# ש״ח", "📦 Delivery from # ₪", "📦 Доставка от # ₪", "📦 توصيل من # ₪"],
+    ["👕🧢 #+# ב־# ש״ח", "👕🧢 #+# for # ₪", "👕🧢 #+# за # ₪", "👕🧢 #+# بـ # ₪"],
+    ["🧪 גרסת ניסיון", "🧪 Preview version", "🧪 Тестовая версия", "🧪 نسخة تجريبية"],
+    ["🚀 ההשקה בעוד # ימים", "🚀 Launching in # days", "🚀 Запуск через # дн.", "🚀 الإطلاق بعد # أيام"],
+    ["🚀 ההשקה מחר!", "🚀 Launching tomorrow!", "🚀 Запуск завтра!", "🚀 الإطلاق غدًا!"],
+    ["🎉 השקנו!", "🎉 We've launched!", "🎉 Мы запустились!", "🎉 أطلقنا!"],
+    ["☰ תפריט", "☰ Menu", "☰ Меню", "☰ القائمة"],
+    ["✕ לסגור", "✕ Close", "✕ Закрыть", "✕ إغلاق"],
+    ["איך זה עובד", "How it works", "Как это работает", "كيف يعمل"],
+    ["ביקורות", "Reviews", "Отзывы", "التقييمات"],
+    ["🧵 כל פריט מוזמן במיוחד בשבילכם", "🧵 Every item is ordered just for you", "🧵 Каждая вещь заказывается специально для вас", "🧵 كل قطعة تُطلب خصيصًا لكم"],
+    ["לכובעים 🧢", "Caps 🧢", "Кепки 🧢", "القبعات 🧢"],
+    ["תשלום מאובטח", "Secure payment", "Безопасная оплата", "دفع آمن"],
+    ["בטופס של PayPal, בלי חשבון", "PayPal form, no account needed", "Через форму PayPal, без аккаунта", "عبر نموذج PayPal بدون حساب"],
+    ["החזרה תוך # יום", "Returns within # days", "Возврат в течение # дней", "إرجاع خلال # يومًا"],
+    ["לפי מדיניות ההחזרות", "Under our returns policy", "По правилам возврата", "حسب سياسة الإرجاع"],
+    ["מוזמן במיוחד", "Made to order", "Под заказ", "يُطلب خصيصًا"],
+    ["כל פריט מוזמן בשבילכם", "Each item is ordered for you", "Каждая вещь заказывается для вас", "كل قطعة تُطلب لكم"],
+    ["איסוף עצמי חינם", "Free pickup", "Бесплатный самовывоз", "استلام ذاتي مجاني"],
+    ["מראשון לציון", "from Rishon LeZion", "из Ришон-ле-Циона", "من ريشون لتسيون"],
+    ["כמה חוסכים?", "How much do you save?", "Сколько можно сэкономить?", "كم توفّرون؟"],
+    ["חולצה אחת", "One T-shirt", "Одна футболка", "قميص واحد"],
+    ["# חולצות", "# T-shirts", "# футболки", "# قمصان"],
+    ["# חולצות + # כובעים", "# T-shirts + # caps", "# футболки + # кепки", "# قمصان + # قبعات"],
+    ["חוסכים # ש״ח", "Save # ₪", "Экономия # ₪", "وفّر # ₪"],
+    ["הכי משתלם", "Best value", "Самое выгодное", "الأكثر توفيرًا"],
+    ["🎟️ ויש גם קוד הנחה לחברים: HEXA# נותן #% הנחה בסל.", "🎟️ There's also a friends' discount code: HEXA# gives #% off in the cart.", "🎟️ Есть и промокод для друзей: HEXA# даёт скидку #% в корзине.", "🎟️ ويوجد أيضًا كود خصم للأصدقاء: HEXA# يعطي خصم #% في السلة."],
+    ["📏 איזו מידה הכובע?", "📏 What size is the cap?", "📏 Какой размер у кепки?", "📏 ما مقاس القبعة؟"],
+    ["לכובע יש מידה אחת עם רצועה מתכווננת מאחור. הוא מתאים לרוב הנערים והמבוגרים. מהדקים או משחררים את הרצועה עד שנוח.", "The cap is one size with an adjustable strap at the back. It fits most teens and adults. Tighten or loosen the strap until it feels right.", "Кепка одного размера с регулируемым ремешком сзади. Подходит большинству подростков и взрослых. Затяните или ослабьте ремешок, чтобы было удобно.", "القبعة بمقاس واحد مع حزام قابل للتعديل من الخلف. تناسب معظم المراهقين والبالغين. شدّوا الحزام أو أرخوه حتى تشعروا بالراحة."],
+    ["איך מכבסים? ביד, במים קרים, ומייבשים באוויר. לא במייבש.", "How to wash? By hand, in cold water, and air dry. No dryer.", "Как стирать? Вручную, в холодной воде, сушить на воздухе. Не в сушилке.", "كيف تُغسل؟ باليد بماء بارد، وتُجفف في الهواء. ليس في المجفف."],
+    ["הרכיבו לוק", "Build a look", "Соберите образ", "اصنعوا إطلالة"],
+    ["בוחרים חולצה וכובע, ומוסיפים את שניהם לסל בלחיצה אחת.", "Pick a T-shirt and a cap, and add both to the cart in one click.", "Выберите футболку и кепку и добавьте обе в корзину одним нажатием.", "اختاروا قميصًا وقبعة وأضيفوهما إلى السلة بنقرة واحدة."],
+    ["חולצה", "T-shirt", "Футболка", "قميص"],
+    ["כובע", "Cap", "Кепка", "قبعة"],
+    ["מידה", "Size", "Размер", "المقاس"],
+    ["ביחד:", "Together:", "Вместе:", "معًا:"],
+    ["להוסיף את הלוק לסל", "Add the look to cart", "Добавить образ в корзину", "أضيفوا الإطلالة إلى السلة"],
+    ["איך זה עובד?", "How does it work?", "Как это работает?", "كيف يعمل؟"],
+    ["בוחרים", "Choose", "Выбираете", "تختارون"],
+    ["חולצה, כובע, צבע ומידה.", "T-shirt, cap, color and size.", "Футболку, кепку, цвет и размер.", "قميص، قبعة، لون ومقاس."],
+    ["משלמים", "Pay", "Оплачиваете", "تدفعون"],
+    ["בכרטיס אשראי, בטופס המאובטח של PayPal.", "By card, in PayPal's secure form.", "Картой, в защищённой форме PayPal.", "ببطاقة ائتمان في نموذج PayPal الآمن."],
+    ["מזמינים בשבילכם", "We order it for you", "Заказываем для вас", "نطلبها لكم"],
+    ["כל פריט מוזמן במיוחד, ואז נארז בשקית של HEXA.", "Each item is ordered just for you, then packed in a HEXA bag.", "Каждая вещь заказывается специально, затем упаковывается в пакет HEXA.", "كل قطعة تُطلب خصيصًا ثم تُغلّف في كيس HEXA."],
+    ["מגיע אליכם", "It arrives", "Доставка к вам", "تصل إليكم"],
+    ["בדרך כלל תוך # עד # שבועות, או באיסוף עצמי.", "Usually within # to # weeks, or by pickup.", "Обычно за # – # недели, или самовывоз.", "عادةً خلال # إلى # أسابيع، أو استلام ذاتي."],
+    ["עוד אין ביקורות, כי עוד לא התחלנו למכור. קניתם? ספרו לנו איך יצא, ונעלה את הביקורת שלכם לכאן.", "No reviews yet, because we haven't started selling. Bought something? Tell us how it went and we'll post your review here.", "Отзывов пока нет, ведь продажи ещё не начались. Купили? Расскажите нам, и мы опубликуем ваш отзыв здесь.", "لا توجد تقييمات بعد لأننا لم نبدأ البيع. اشتريتم؟ أخبرونا كيف كانت التجربة وسننشر تقييمكم هنا."],
+    ["⭐ לשלוח ביקורת בוואטסאפ", "⭐ Send a review on WhatsApp", "⭐ Отправить отзыв в WhatsApp", "⭐ أرسلوا تقييمًا عبر واتساب"],
+    ["לובשים HEXA? תייגו אותנו!", "Wearing HEXA? Tag us!", "Носите HEXA? Отметьте нас!", "تلبسون HEXA؟ اذكرونا!"],
+    ["מצלמים, מעלים, ומתייגים את ‎@hexa# בטיקטוק או את ‎@hexa.# באינסטגרם, עם ‎#HEXAקיץ.", "Snap a photo, post it, and tag ‎@hexa# on TikTok or ‎@hexa.# on Instagram with ‎#HEXAקיץ.", "Сфотографируйте, выложите и отметьте ‎@hexa# в TikTok или ‎@hexa.# в Instagram с ‎#HEXAקיץ.", "صوّروا وانشروا واذكروا ‎@hexa# على تيك توك أو ‎@hexa.# على إنستغرام مع ‎#HEXAקיץ."],
+    ["⏰ בדרך כלל עונים תוך כמה שעות.", "⏰ We usually reply within a few hours.", "⏰ Обычно отвечаем в течение нескольких часов.", "⏰ عادةً نرد خلال بضع ساعات."],
+    ["אפשר כבר לקנות?", "Can I buy already?", "Уже можно купить?", "هل يمكن الشراء الآن؟"],
+    ["ההשקה היא ב־# בינואר. עד אז התשלום באתר הוא במצב בדיקה, ולא יורד כסף.", "We launch on January #. Until then, payment on the site is in test mode and no money is charged.", "Запуск # января. До этого оплата на сайте в тестовом режиме, деньги не списываются.", "الإطلاق في # يناير. حتى ذلك الحين الدفع في الموقع تجريبي ولا يُخصم مال."],
+    ["תוך כמה זמן זה מגיע?", "How long does delivery take?", "Сколько ждать доставку?", "كم يستغرق الوصول؟"],
+    ["בדרך כלל תוך # עד # שבועות מההזמנה. לפעמים קצת יותר ולפעמים פחות. בעמוד התודה ובסל רואים גם צפי הגעה.", "Usually # to # weeks from ordering. Sometimes a bit more, sometimes less. You'll also see an estimated date in the cart and on the thank-you page.", "Обычно # – # недели с момента заказа. Иногда чуть дольше, иногда быстрее. Примерную дату видно в корзине и на странице благодарности.", "عادةً خلال # إلى # أسابيع من الطلب. أحيانًا أكثر قليلًا وأحيانًا أقل. ترون الموعد المتوقع في السلة وصفحة الشكر."],
+    ["למה לוקח # עד # שבועות?", "Why does it take # to # weeks?", "Почему # – # недели?", "لماذا يستغرق # إلى # أسابيع؟"],
+    ["כי כל פריט מוזמן במיוחד בשבילכם אחרי שאתם קונים. ככה אין מלאי שנזרק, והמחיר נשאר נמוך.", "Because each item is ordered just for you after you buy. That means no wasted stock, and prices stay low.", "Потому что каждая вещь заказывается специально для вас после покупки. Так нет лишних запасов, а цены остаются низкими.", "لأن كل قطعة تُطلب خصيصًا لكم بعد الشراء. هكذا لا يوجد مخزون مهدور ويبقى السعر منخفضًا."],
+    ["אפשר להחליף מידה?", "Can I exchange the size?", "Можно обменять размер?", "هل يمكن تبديل المقاس؟"],
+    ["כן. כותבים לנו בוואטסאפ תוך # יום מקבלת החבילה, והפריט צריך להיות חדש, לא כבוס ועם התווית. כל הפרטים במדיניות ההחזרות למטה.", "Yes. Message us on WhatsApp within # days of receiving the package. The item must be new, unwashed and with the tag. Full details in the returns policy below.", "Да. Напишите нам в WhatsApp в течение # дней после получения. Вещь должна быть новой, нестираной и с биркой. Подробности в правилах возврата ниже.", "نعم. راسلونا على واتساب خلال # يومًا من استلام الطرد. يجب أن تكون القطعة جديدة وغير مغسولة ومع البطاقة. التفاصيل في سياسة الإرجاع أدناه."],
+    ["איך משלמים?", "How do I pay?", "Как оплатить?", "كيف أدفع؟"],
+    ["בכרטיס אשראי או דביט, בטופס המאובטח של PayPal. לא צריך חשבון PayPal, ואנחנו לא רואים את פרטי הכרטיס.", "By credit or debit card, in PayPal's secure form. No PayPal account needed, and we never see your card details.", "Кредитной или дебетовой картой в защищённой форме PayPal. Аккаунт PayPal не нужен, данные карты мы не видим.", "ببطاقة ائتمان أو خصم في نموذج PayPal الآمن. لا حاجة لحساب PayPal ولا نرى تفاصيل البطاقة."],
+    ["אפשר לשלוח כמתנה?", "Can I send it as a gift?", "Можно отправить в подарок?", "هل يمكن إرسالها كهدية؟"],
+    ["בטח! בסל מסמנים \"🎁 זו מתנה\" ואפשר לכתוב הקדשה קצרה. נצרף אותה לחבילה.", "Sure! Tick \"🎁 This is a gift\" in the cart and write a short note. We'll add it to the package.", "Конечно! Отметьте в корзине «🎁 Это подарок» и напишите короткое пожелание. Мы вложим его в посылку.", "بالتأكيد! ضعوا علامة \"🎁 هذه هدية\" في السلة واكتبوا إهداءً قصيرًا. سنرفقه بالطرد."],
+    ["איך יודעים מתי ההזמנה מגיעה?", "How do I know when my order arrives?", "Как узнать, когда придёт заказ?", "كيف أعرف متى يصل الطلب؟"],
+    ["אחרי התשלום מקבלים מספר הזמנה. אפשר לכתוב לנו בוואטסאפ עם המספר, ונעדכן איפה החבילה.", "After paying you get an order number. Message us on WhatsApp with it and we'll update you on the package.", "После оплаты вы получаете номер заказа. Напишите нам его в WhatsApp, и мы сообщим, где посылка.", "بعد الدفع تحصلون على رقم طلب. راسلونا به على واتساب وسنخبركم أين الطرد."],
+    ["למדיניות ההחזרות ←", "Returns policy ←", "Правила возврата ←", "سياسة الإرجاع ←"],
+    ["מידע", "Info", "Информация", "معلومات"],
+    ["מדיניות החזרות", "Returns policy", "Правила возврата", "سياسة الإرجاع"],
+    ["תקנון", "Terms", "Условия", "الشروط"],
+    ["פרטיות", "Privacy", "Конфиденциальность", "الخصوصية"],
+    ["הצהרת נגישות", "Accessibility statement", "Заявление о доступности", "بيان إمكانية الوصول"],
+    ["עקבו אחרינו", "Follow us", "Подписывайтесь", "تابعونا"],
+    ["חולצה אחת. קיץ שלם.", "One shirt. A whole summer.", "Одна футболка. Целое лето.", "قميص واحد. صيف كامل."],
+    ["ראשון לציון", "Rishon LeZion", "Ришон-ле-Цион", "ريشون لتسيون"],
+    ["© # HEXA · הכתובת עוברת רק עם ההזמנה · תמונות המוצרים הן הדמיה", "© # HEXA · Your address is only sent with your order · Product photos are illustrations", "© # HEXA · Адрес передаётся только вместе с заказом · Фото товаров — иллюстрации", "© # HEXA · يُرسل العنوان مع الطلب فقط · صور المنتجات توضيحية"],
+    ["❤️ המועדפים שלי", "❤️ My favorites", "❤️ Избранное", "❤️ المفضلة"],
+    ["עוד אין מועדפים. לוחצים על 🤍 ליד חולצה או כובע.", "No favorites yet. Tap 🤍 next to a T-shirt or cap.", "Избранного пока нет. Нажмите 🤍 рядом с футболкой или кепкой.", "لا توجد مفضلة بعد. اضغطوا 🤍 بجانب قميص أو قبعة."],
+    ["לראות", "View", "Смотреть", "عرض"],
+    ["📤 לשתף", "📤 Share", "📤 Поделиться", "📤 مشاركة"],
+    ["✓ נוסף לסל", "✓ Added to cart", "✓ Добавлено в корзину", "✓ أُضيف إلى السلة"],
+    ["לסל", "Cart", "Корзина", "السلة"],
+    ["קוד HEXA# (#%)", "Code HEXA# (#%)", "Код HEXA# (#%)", "كود HEXA# (#%)"],
+    ["🧢 כובע מתאים? רק # ש״ח", "🧢 A matching cap? Only # ₪", "🧢 Кепка в тон? Всего # ₪", "🧢 قبعة مناسبة؟ فقط # ₪"],
+    ["🎟️ יש לכם קוד הנחה?", "🎟️ Have a discount code?", "🎟️ Есть промокод?", "🎟️ لديكم كود خصم؟"],
+    ["להפעיל", "Apply", "Применить", "تفعيل"],
+    ["✓ הקוד הופעל: #% הנחה על המוצרים", "✓ Code applied: #% off products", "✓ Код применён: скидка #% на товары", "✓ تم تفعيل الكود: خصم #% على المنتجات"],
+    ["הקוד הזה לא קיים 🤔", "That code doesn't exist 🤔", "Такого кода нет 🤔", "هذا الكود غير موجود 🤔"],
+    ["כתבו קוד קודם", "Enter a code first", "Сначала введите код", "اكتبوا الكود أولًا"],
+    ["🎁 זו מתנה", "🎁 This is a gift", "🎁 Это подарок", "🎁 هذه هدية"],
+    ["הקדשה קצרה (לא חובה)", "Short gift note (optional)", "Короткое пожелание (необязательно)", "إهداء قصير (اختياري)"],
+    ["🗓 צפי הגעה: בערך בין #.# ל־#.#", "🗓 Estimated arrival: around #.# – #.#", "🗓 Ожидаемая доставка: примерно #.# – #.#", "🗓 الوصول المتوقع: تقريبًا بين #.# و#.#"],
+    ["💡 עוד חולצה אחת, ושתיהן ב־# ש״ח במקום #!", "💡 One more T-shirt and both are # ₪ instead of #!", "💡 Ещё одна футболка — и обе за # ₪ вместо #!", "💡 قميص آخر وكلاهما بـ # ₪ بدلًا من #!"],
+    ["💡 עוד חולצה אחת, ושלושתן ב־# ש״ח במקום #!", "💡 One more T-shirt and all three are # ₪ instead of #!", "💡 Ещё одна футболка — и все три за # ₪ вместо #!", "💡 قميص آخر والثلاثة بـ # ₪ بدلًا من #!"],
+    ["הסל ריק 🛒", "Your cart is empty 🛒", "Корзина пуста 🛒", "السلة فارغة 🛒"],
+    ["מה בא לכם?", "What would you like?", "Что вам нравится?", "ماذا تريدون؟"],
+    ["לחולצות 👕", "T-shirts 👕", "Футболки 👕", "القمصان 👕"],
+    ["📋 להעתיק את מספר ההזמנה", "📋 Copy order number", "📋 Скопировать номер заказа", "📋 نسخ رقم الطلب"],
+    ["🖨 לשמור / להדפיס", "🖨 Save / print", "🖨 Сохранить / распечатать", "🖨 حفظ / طباعة"],
+    ["📋 מספר ההזמנה הועתק", "📋 Order number copied", "📋 Номер заказа скопирован", "📋 تم نسخ رقم الطلب"],
+    ["💡 עוד כובע אחד, וזה מבצע לכל החברים: # חולצות + # כובעים ב־# ש״ח!", "💡 One more cap and it's the friends' deal: # T-shirts + # caps for # ₪!", "💡 Ещё одна кепка — и это акция для друзей: # футболки + # кепки за # ₪!", "💡 قبعة أخرى وهذا عرض الأصدقاء: # قمصان + # قبعات بـ # ₪!"],
+    ["💡 עוד # כובעים, וזה מבצע לכל החברים: # חולצות + # כובעים ב־# ש״ח!", "💡 # more caps and it's the friends' deal: # T-shirts + # caps for # ₪!", "💡 Ещё # кепки — и это акция для друзей: # футболки + # кепки за # ₪!", "💡 # قبعات أخرى وهذا عرض الأصدقاء: # قمصان + # قبعات بـ # ₪!"],
     ["הנחת מבצע", "Deal discount", "Скидка по акции", "خصم العرض"],
     ["👕🧢 מבצע לכל החברים: # חולצות ו־# כובעים ב־# ש״ח", "👕🧢 Deal for all the friends: # T-shirts and # caps for # ₪", "👕🧢 Акция для всех друзей: # футболки и # кепки за # ₪", "👕🧢 عرض لكل الأصدقاء: # قمصان و# قبعات بـ # ₪"],
     // חולצות ומידות
@@ -2213,6 +2911,7 @@ document.addEventListener("click", event => {
     ["במפות אוצר, X מסמן איפה האוצר. ב־HEXA, ה־X מסמן את החולצה שחיפשת.", "On treasure maps, X marks the treasure. At HEXA, the X marks the T-shirt you were looking for.", "На картах сокровищ X отмечает клад. В HEXA X отмечает футболку, которую ты искал.", "في خرائط الكنوز، X تحدد مكان الكنز. في HEXA، الـ X تحدد القميص الذي كنت تبحث عنه."],
     ["ביחד זה יותר טוב.", "Better together.", "Вместе лучше.", "معًا أفضل."],
     ["משושים נצמדים זה לזה ויוצרים כוורת. כל מי שמצטרף ל־HEXA מגדיל את החבורה. בגלל זה יש מבצע: # חולצות ב־# ש״ח, ו־# ב־# ש״ח. אחת לך, והשאר לחברים.", "Hexagons fit together to make a hive. Everyone who joins HEXA makes the crew bigger. That's why there's a deal: # T-shirts for # ₪, and # for # ₪. One for you, the rest for your friends.", "Шестиугольники складываются в соты. Каждый, кто присоединяется к HEXA, делает компанию больше. Поэтому есть акция: # футболки за # ₪ и # за # ₪. Одна тебе, остальные друзьям.", "الأشكال السداسية تلتصق ببعضها لتصنع خلية. كل من ينضم إلى HEXA يكبّر المجموعة. لذلك هناك عرض: # قمصان بـ # ₪، و# بـ # ₪. واحد لك، والباقي لأصدقائك."],
+    ["משושים נצמדים זה לזה ויוצרים כוורת. כל מי שמצטרף ל־HEXA מגדיל את החבורה. בגלל זה יש מבצע: # חולצות ב־# ש״ח, # ב־# ש״ח, ו־# חולצות + # כובעים ב־# ש״ח. אחת לך, והשאר לחברים.", "Hexagons fit together to make a hive. Everyone who joins HEXA makes the crew bigger. That's why there's a deal: # T-shirts for # ₪, # for # ₪, and # T-shirts + # caps for # ₪. One for you, the rest for your friends.", "Шестиугольники складываются в соты. Каждый, кто присоединяется к HEXA, делает компанию больше. Поэтому есть акция: # футболки за # ₪, # за # ₪, и # футболки + # кепки за # ₪. Одна тебе, остальные друзьям.", "الأشكال السداسية تلتصق ببعضها لتصنع خلية. كل من ينضم إلى HEXA يكبّر المجموعة. لذلك هناك عرض: # قمصان بـ # ₪، و# بـ # ₪، و# قمصان + # قبعات بـ # ₪. واحد لك، والباقي لأصدقائك."],
     ["HEXA. סימן אחד. קיץ שלם. חבורה אחת.", "HEXA. One sign. A whole summer. One crew.", "HEXA. Один знак. Целое лето. Одна команда.", "HEXA. علامة واحدة. صيف كامل. مجموعة واحدة."],
     ["לבחור את החולצה שלי", "Choose my T-shirt", "Выбрать свою футболку", "اختر قميصي"],
     ["לראות את המבצעים", "See the deals", "Смотреть акции", "شاهد العروض"],
